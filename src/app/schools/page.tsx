@@ -742,15 +742,19 @@ export default function SchoolsPage() {
                     </div>
 
                     {promoError && (
-                      <p className="text-xs font-bold text-rose-600 flex items-center gap-1.5">
-                        ⚠️ {promoError}
+                      <p className="text-xs font-semibold text-rose-600 flex items-center gap-1.5">
+                        <AlertCircle size={14} className="shrink-0" />
+                        <span>{promoError}</span>
                       </p>
                     )}
 
                     {appliedPromo === 'SCHOOL199' && (
-                      <div className="p-3 bg-emerald-50 border border-emerald-200 rounded-xl text-emerald-800 text-xs font-bold flex items-center justify-between">
-                        <span>🎉 Fee-waiver code <strong>SCHOOL199</strong> applied!</span>
-                        <span className="bg-emerald-600 text-white text-xs px-2 py-0.5 rounded-full font-black">100% OFF</span>
+                      <div className="p-3 bg-emerald-50 border border-emerald-200 rounded-xl text-emerald-800 text-xs font-semibold flex items-center justify-between">
+                        <div className="flex items-center gap-1.5">
+                          <CheckCircle2 size={15} className="text-emerald-600 shrink-0" />
+                          <span>Fee-waiver code <strong>SCHOOL199</strong> applied</span>
+                        </div>
+                        <span className="bg-emerald-600 text-white text-xs px-2 py-0.5 rounded-md font-semibold">100% OFF</span>
                       </div>
                     )}
                   </div>

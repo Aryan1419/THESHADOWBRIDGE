@@ -133,9 +133,8 @@ export default function ResourcesIndexPage() {
       {/* Hero Header */}
       <section className="pt-32 pb-14 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto w-full relative">
         <div className="text-center max-w-3xl mx-auto space-y-4">
-          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-primary/10 text-primary font-bold text-xs uppercase tracking-wider border border-primary/20 shadow-xs">
-            <Sparkles size={14} className="text-secondary" />
-            Knowledge Base &amp; Family Guides
+          <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-md bg-primary/10 text-primary font-semibold text-xs border border-primary/20 shadow-xs">
+            <span>Knowledge Base &amp; Family Guides</span>
           </div>
 
           <h1 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-primary leading-tight">

@@ -4,7 +4,7 @@ import React from 'react';
 import Link from 'next/link';
 import { motion } from 'framer-motion';
 import { 
-  Sparkles, CheckCircle2, Heart, GraduationCap, Users, 
+  CheckCircle2, Heart, GraduationCap, Users, 
   ArrowRight, ShieldCheck, Star, Calendar, Smile, Award
 } from 'lucide-react';
 
@@ -71,17 +71,13 @@ export default function ForShadowTeachers() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
 
       {/* Hero Banner */}
-      <section className="relative pt-32 pb-16 lg:pt-40 lg:pb-20 overflow-hidden bg-gradient-to-b from-[#F7F5FC] to-white border-b border-brand-border">
-        <div className="absolute top-1/4 left-0 w-64 h-64 bg-secondary/5 rounded-full blur-3xl pointer-events-none"></div>
-        <div className="absolute bottom-10 right-0 w-80 h-80 bg-accent/5 rounded-full blur-3xl pointer-events-none"></div>
-        
+      <section className="relative pt-32 pb-16 lg:pt-40 lg:pb-20 overflow-hidden bg-[#F7F5FC] border-b border-brand-border">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
-          <div className="inline-flex items-center gap-2 px-3 py-1 bg-primary/10 text-primary rounded-full text-xs font-bold uppercase tracking-wider mb-4">
-            <Sparkles size={14} className="text-secondary" />
+          <div className="inline-flex items-center gap-1.5 px-3 py-1 bg-primary/10 text-primary rounded-md text-xs font-semibold mb-4">
             <span>Join Our Educator Network</span>
           </div>
-          <h1 className="font-serif text-3xl sm:text-5xl font-black text-primary leading-tight max-w-4xl mx-auto">
-            Empower. Support. Make a Difference.
+          <h1 className="font-serif text-3xl sm:text-5xl font-bold text-primary leading-tight max-w-4xl mx-auto">
+            Professional Shadow Teacher Placement &amp; Supervision
           </h1>
           <p className="text-brand-muted text-base sm:text-lg max-w-2xl mx-auto mt-4 font-sans">
             Become a professional Shadow Teacher. Help kids with special needs adapt, learn, and grow independently inside mainstream schools.
@@ -108,9 +104,9 @@ export default function ForShadowTeachers() {
               </div>
 
               {/* Roles & Responsibilities */}
-              <div className="bg-brand-light/30 border border-brand-border rounded-3xl p-8 space-y-6">
+              <div className="bg-[#F7F5FC] border border-brand-border rounded-xl p-8 space-y-6">
                 <h3 className="font-serif text-xl font-bold text-primary flex items-center gap-2">
-                  <Award className="text-secondary" size={22} />
+                  <Award className="text-primary" size={22} />
                   <span>Key Responsibilities</span>
                 </h3>
                 <div className="grid grid-cols-1 gap-4">
@@ -118,7 +114,7 @@ export default function ForShadowTeachers() {
                     const [title, desc] = role.split(': ');
                     return (
                       <div key={idx} className="flex items-start gap-3">
-                        <CheckCircle2 size={18} className="text-secondary mt-0.5 flex-shrink-0" />
+                        <CheckCircle2 size={18} className="text-primary mt-0.5 flex-shrink-0" />
                         <div>
                           <strong className="text-brand-dark text-sm sm:text-base">{title}:</strong>
                           <span className="text-brand-muted text-sm sm:text-base pl-1">{desc}</span>
@@ -136,8 +132,8 @@ export default function ForShadowTeachers() {
                 </h3>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   {qualifications.map((qual, idx) => (
-                    <div key={idx} className="bg-white border border-brand-border p-6 rounded-2xl flex items-start gap-3 shadow-sm hover:shadow-md transition-shadow">
-                      <GraduationCap className="text-secondary mt-0.5 flex-shrink-0" size={20} />
+                    <div key={idx} className="bg-white border border-brand-border p-6 rounded-xl flex items-start gap-3 shadow-sm hover:shadow-md transition-shadow">
+                      <GraduationCap className="text-primary mt-0.5 flex-shrink-0" size={20} />
                       <p className="text-brand-dark text-sm font-semibold leading-relaxed">{qual}</p>
                     </div>
                   ))}
@@ -145,12 +141,12 @@ export default function ForShadowTeachers() {
               </div>
 
               {/* Training Callout */}
-              <div className="border border-brand-border rounded-3xl p-8 flex flex-col sm:flex-row items-center gap-6 bg-gradient-to-r from-brand-light to-white">
-                <div className="p-4 bg-primary text-white rounded-2xl flex-shrink-0">
+              <div className="border border-brand-border rounded-xl p-8 flex flex-col sm:flex-row items-center gap-6 bg-[#F7F5FC]">
+                <div className="p-4 bg-primary text-white rounded-xl flex-shrink-0">
                   <Calendar size={32} className="text-accent" />
                 </div>
                 <div className="space-y-2 text-center sm:text-left">
-                  <h4 className="font-serif font-bold text-primary text-lg">Continuous Upskilling & Mentoring</h4>
+                  <h4 className="font-serif font-bold text-primary text-lg">Continuous Upskilling &amp; Mentoring</h4>
                   <p className="text-brand-muted text-sm leading-relaxed">
                     Even if you don't have extensive experience, our Lead Mentors provide initial onboarding training, curriculum adaptation resources, and ongoing behavior therapy classes to ensure you feel supported in the classroom.
                   </p>
@@ -161,19 +157,19 @@ export default function ForShadowTeachers() {
 
             {/* Right Sidebar (4 Columns) */}
             <div className="lg:col-span-4">
-              <div className="bg-[#F7F5FC] border border-brand-border rounded-3xl p-6 sm:p-8 space-y-6 shadow-sm">
+              <div className="bg-[#F7F5FC] border border-brand-border rounded-xl p-6 sm:p-8 space-y-6 shadow-sm">
                 <div>
-                  <h3 className="font-serif text-xl font-black text-primary">
+                  <h3 className="font-serif text-xl font-bold text-primary">
                     Why Register With Us
                   </h3>
-                  <p className="text-brand-muted text-xs mt-1">Unlock your potential in special education careers.</p>
+                  <p className="text-brand-muted text-xs mt-1">Special education careers and verified school placements.</p>
                 </div>
 
                 <div className="space-y-6">
                   {benefits.map((benefit, idx) => (
                     <div key={idx} className="space-y-1.5 border-b border-brand-border/60 last:border-b-0 pb-4 last:pb-0">
                       <div className="flex items-center gap-2 text-primary font-bold text-sm sm:text-base">
-                        <span className="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+                        <span className="w-1.5 h-1.5 rounded-full bg-primary"></span>
                         <span>{benefit.title}</span>
                       </div>
                       <p className="text-brand-muted text-xs sm:text-sm leading-relaxed pl-3.5">
@@ -190,10 +186,10 @@ export default function ForShadowTeachers() {
       </section>
 
       {/* Resource & Knowledge Guides Section */}
-      <section className="py-12 bg-purple-50/40 border-t border-brand-border/80">
+      <section className="py-12 bg-white border-t border-brand-border">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
           <div className="text-center max-w-2xl mx-auto space-y-2">
-            <span className="text-xs font-bold text-secondary uppercase tracking-wider bg-pink-100 px-3 py-1 rounded-full border border-pink-200">
+            <span className="text-xs font-semibold text-primary bg-primary/10 px-3 py-1 rounded-md">
               Essential Guides
             </span>
             <h2 className="font-serif text-2xl sm:text-3xl font-bold text-primary">
@@ -207,9 +203,9 @@ export default function ForShadowTeachers() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-4 pt-2">
             <Link
               href="/resources/what-is-a-shadow-teacher"
-              className="p-5 rounded-2xl bg-white border border-brand-border hover:border-primary/40 hover:shadow-md transition-all space-y-2 group"
+              className="p-5 rounded-xl bg-white border border-brand-border hover:border-primary/40 hover:shadow-md transition-all space-y-2 group"
             >
-              <h3 className="font-serif text-base font-bold text-primary group-hover:text-secondary transition-colors">
+              <h3 className="font-serif text-base font-bold text-primary group-hover:text-primary transition-colors">
                 What is a Shadow Teacher?
               </h3>
               <p className="text-xs text-gray-600 leading-relaxed">
@@ -222,9 +218,9 @@ export default function ForShadowTeachers() {
 
             <Link
               href="/resources/shadow-teacher-vs-special-educator"
-              className="p-5 rounded-2xl bg-white border border-brand-border hover:border-primary/40 hover:shadow-md transition-all space-y-2 group"
+              className="p-5 rounded-xl bg-white border border-brand-border hover:border-primary/40 hover:shadow-md transition-all space-y-2 group"
             >
-              <h3 className="font-serif text-base font-bold text-primary group-hover:text-secondary transition-colors">
+              <h3 className="font-serif text-base font-bold text-primary group-hover:text-primary transition-colors">
                 Shadow Teacher vs Special Educator
               </h3>
               <p className="text-xs text-gray-600 leading-relaxed">
@@ -237,9 +233,9 @@ export default function ForShadowTeachers() {
 
             <Link
               href="/resources/shadow-teacher-cost-by-city"
-              className="p-5 rounded-2xl bg-white border border-brand-border hover:border-primary/40 hover:shadow-md transition-all space-y-2 group"
+              className="p-5 rounded-xl bg-white border border-brand-border hover:border-primary/40 hover:shadow-md transition-all space-y-2 group"
             >
-              <h3 className="font-serif text-base font-bold text-primary group-hover:text-secondary transition-colors">
+              <h3 className="font-serif text-base font-bold text-primary group-hover:text-primary transition-colors">
                 Shadow Teacher Costs &amp; Fees
               </h3>
               <p className="text-xs text-gray-600 leading-relaxed">
@@ -254,9 +250,9 @@ export default function ForShadowTeachers() {
       </section>
 
       {/* Large CTA Section */}
-      <section className="py-16 bg-gradient-to-b from-white to-[#F7F5FC] text-center border-t border-brand-border">
+      <section className="py-16 bg-[#F7F5FC] text-center border-t border-brand-border">
         <div className="max-w-4xl mx-auto px-4 space-y-6">
-          <h2 className="font-serif text-3xl sm:text-4xl font-black text-primary">
+          <h2 className="font-serif text-3xl sm:text-4xl font-bold text-primary">
             Ready to Begin Your Placement Journey?
           </h2>
           <p className="text-brand-muted text-base max-w-xl mx-auto leading-relaxed">
@@ -265,7 +261,7 @@ export default function ForShadowTeachers() {
           <div className="pt-2">
             <Link
               href="/register/shadow-teacher"
-              className="px-10 py-4 btn-gradient text-white font-bold text-lg rounded-full inline-flex items-center gap-2 hover:scale-105 active:scale-95 transition-all shadow-lg"
+              className="px-8 py-3.5 bg-primary hover:bg-primary/95 text-white font-bold text-base rounded-xl inline-flex items-center gap-2 transition-all shadow-sm"
             >
               Register as Shadow Teacher
               <ArrowRight size={20} />

@@ -5,7 +5,8 @@ import Link from 'next/link';
 import { motion } from 'framer-motion';
 import { 
   Sparkles, Check, ArrowRight, MapPin, PhoneCall, ShieldCheck, HeartHandshake, Globe, Laptop,
-  Activity, MessageSquare, Brain, GraduationCap, Smile, Dumbbell, Puzzle, HeartPulse, Users
+  Activity, MessageSquare, Brain, GraduationCap, Smile, Dumbbell, Puzzle, HeartPulse, Users,
+  Home, Target, TrendingUp
 } from 'lucide-react';
 
 import Navbar from '@/components/Navbar';
@@ -165,25 +166,25 @@ export default function TherapiesLandingPage() {
 
             {/* Right Card / Graphic */}
             <div className="lg:col-span-5 relative">
-              <div className="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-white bg-white p-6 space-y-4 text-left">
+              <div className="relative rounded-2xl overflow-hidden shadow-sm border border-brand-border bg-white p-6 space-y-4 text-left">
                 <div className="flex items-center gap-3 border-b border-brand-border/60 pb-4">
-                  <div className="w-12 h-12 rounded-2xl bg-purple-100 text-purple-700 flex items-center justify-center font-bold text-xl shrink-0">
-                    🌐
+                  <div className="w-10 h-10 rounded-xl bg-brand-light text-primary border border-brand-border flex items-center justify-center shrink-0">
+                    <Globe size={20} className="text-primary" />
                   </div>
                   <div>
-                    <span className="text-xs font-extrabold text-secondary uppercase tracking-wider">Comprehensive Therapy Care</span>
+                    <span className="text-xs font-semibold text-accent uppercase tracking-wider">Comprehensive Therapy Care</span>
                     <h2 className="font-serif text-lg font-bold text-primary">PAN India &amp; Delhi NCR</h2>
                   </div>
                 </div>
 
-                <div className="space-y-3 text-xs text-brand-dark/80 leading-relaxed font-medium">
-                  <p>• <strong>🌐 Online Services (PAN India):</strong> ABA Online Therapy &amp; 1-on-1 Online Parent Training available to families across all states in India.</p>
-                  <p>• <strong>🏡 In-Home Convenience (Delhi NCR):</strong> Direct doorstep visits by certified Speech, OT, ABA, &amp; Special Educators across Delhi NCR.</p>
-                  <p>• <strong>Customized Progress Reviews:</strong> Structured assessment charts and monthly evaluation reports shared with parents.</p>
+                <div className="space-y-3 text-xs text-brand-dark/80 leading-relaxed font-normal">
+                  <p>• <strong>Online Services (PAN India):</strong> ABA Online Therapy &amp; 1-on-1 Online Parent Training available to families across all states in India.</p>
+                  <p>• <strong>In-Home Convenience (Delhi NCR):</strong> Doorstep visits by certified Speech, OT, ABA, &amp; Special Educators across Delhi NCR.</p>
+                  <p>• <strong>Customized Progress Reviews:</strong> Structured assessment charts and monthly evaluation reports shared directly with parents.</p>
                 </div>
 
-                <div className="p-3 bg-purple-50 rounded-xl text-center text-xs font-bold text-purple-900 border border-purple-200">
-                  🇮🇳 Online Services Available All Over India | 📍 In-Home Visits Across Delhi NCR.
+                <div className="p-3 bg-brand-light rounded-xl text-center text-xs font-medium text-primary border border-brand-border">
+                  Online Services Available All Over India • In-Home Visits Across Delhi NCR
                 </div>
               </div>
             </div>
@@ -193,22 +194,22 @@ export default function TherapiesLandingPage() {
       </section>
 
       {/* Regional Location Banner */}
-      <section className="bg-gradient-to-r from-primary via-[#2A1D4E] to-primary text-white py-4 border-y border-accent/40 shadow-inner">
-        <div className="max-w-7xl mx-auto px-4 text-center flex flex-col sm:flex-row items-center justify-center gap-3 text-xs font-bold">
-          <Globe size={16} className="text-accent shrink-0 animate-pulse" />
-          <span>🌐 <strong>PAN INDIA:</strong> ABA Online Therapy &amp; Online Parent Training available All Over India &nbsp;|&nbsp; 📍 <strong>IN-HOME:</strong> Delhi NCR (Delhi, Noida, Gurugram, Ghaziabad, Faridabad)</span>
+      <section className="bg-primary text-white py-3.5 border-y border-white/10">
+        <div className="max-w-7xl mx-auto px-4 text-center flex flex-col sm:flex-row items-center justify-center gap-2.5 text-xs font-medium">
+          <Globe size={15} className="text-accent shrink-0" />
+          <span><strong>PAN India:</strong> ABA Online Therapy &amp; Online Parent Training available nationwide &nbsp;|&nbsp; <strong>In-Home:</strong> Delhi NCR (Delhi, Noida, Gurugram, Ghaziabad, Faridabad)</span>
         </div>
       </section>
 
       {/* Our Therapy Services Grid (8 Types) */}
-      <section id="services-grid" className="py-16 sm:py-20">
+      <section id="services-grid" className="py-16 sm:py-20 bg-brand-light/20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-3xl mx-auto mb-12 space-y-2">
-            <span className="text-xs font-extrabold text-secondary uppercase tracking-widest bg-secondary/10 px-3 py-1 rounded-full border border-secondary/20">
+            <span className="text-xs font-semibold text-accent uppercase tracking-wider bg-brand-light px-3 py-1 rounded-lg border border-brand-border">
               Specialized Care Categories
             </span>
-            <h2 className="font-serif text-3xl sm:text-4xl font-black text-primary">
-              Our 8 Home Therapy Services
+            <h2 className="font-serif text-3xl sm:text-4xl font-bold text-primary">
+              Our 8 Therapy Services
             </h2>
             <p className="text-xs sm:text-sm text-brand-muted">
               Select any therapy service below to view detailed coverage, targets, and FAQs.
@@ -221,20 +222,20 @@ export default function TherapiesLandingPage() {
               return (
                 <div 
                   key={t.slug}
-                  className="bg-white border border-brand-border rounded-3xl p-6 shadow-md hover:shadow-xl hover:border-primary/50 transition-all flex flex-col justify-between group"
+                  className="bg-white border border-brand-border rounded-xl p-6 shadow-2xs hover:border-primary/40 transition-colors flex flex-col justify-between"
                 >
                   <div className="space-y-4">
                     <div className="flex items-center justify-between">
-                      <div className="w-12 h-12 rounded-2xl bg-brand-light text-primary flex items-center justify-center group-hover:bg-primary group-hover:text-white transition-all shadow-xs">
-                        <IconComp size={22} />
+                      <div className="w-10 h-10 rounded-lg bg-brand-light text-primary border border-brand-border flex items-center justify-center shadow-2xs">
+                        <IconComp size={20} />
                       </div>
-                      <span className="px-2.5 py-0.5 rounded-full bg-brand-light text-primary text-xs font-extrabold uppercase border border-brand-border">
+                      <span className="px-2 py-0.5 rounded-md bg-brand-light text-primary text-2xs font-semibold border border-brand-border">
                         {t.badge}
                       </span>
                     </div>
 
                     <div>
-                      <h3 className="font-serif text-lg font-bold text-primary group-hover:text-secondary transition-colors">
+                      <h3 className="font-serif text-lg font-bold text-primary">
                         {t.name}
                       </h3>
                       <p className="text-xs text-brand-muted mt-2 leading-relaxed">
@@ -243,17 +244,17 @@ export default function TherapiesLandingPage() {
                     </div>
                   </div>
 
-                  <div className="pt-6 border-t border-brand-border/40 mt-6 flex items-center justify-between">
+                  <div className="pt-5 border-t border-brand-border/40 mt-5 flex items-center justify-between">
                     <Link
                       href={`/therapies/${t.slug}`}
-                      className="text-xs font-bold text-primary group-hover:text-secondary flex items-center gap-1 transition-colors"
+                      className="text-xs font-semibold text-primary hover:text-accent flex items-center gap-1 transition-colors"
                     >
                       <span>Learn More</span>
-                      <ArrowRight size={14} />
+                      <ArrowRight size={13} />
                     </Link>
                     <Link
                       href={`/book?service=therapy&type=${t.slug}`}
-                      className="px-3 py-1.5 bg-primary text-white rounded-xl font-bold text-xs hover:bg-primary/90 transition-all"
+                      className="px-3 py-1.5 bg-primary text-white rounded-lg font-semibold text-xs hover:bg-primary/90 transition-colors"
                     >
                       Book ₹99
                     </Link>
@@ -269,9 +270,9 @@ export default function TherapiesLandingPage() {
       <section className="py-14 bg-white border-t border-brand-border/60">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 text-left">
-            <div className="bg-brand-light/30 border border-brand-border p-6 rounded-3xl space-y-2">
-              <div className="w-10 h-10 rounded-xl bg-purple-100 text-purple-700 flex items-center justify-center mb-2 font-bold">
-                🏡
+            <div className="bg-brand-light/30 border border-brand-border p-6 rounded-xl space-y-2">
+              <div className="w-9 h-9 rounded-lg bg-brand-light text-primary border border-brand-border flex items-center justify-center mb-2">
+                <Home size={18} className="text-primary" />
               </div>
               <h3 className="font-serif text-base font-bold text-primary">In-Home Comfort</h3>
               <p className="text-xs text-brand-muted leading-relaxed">
@@ -279,9 +280,9 @@ export default function TherapiesLandingPage() {
               </p>
             </div>
 
-            <div className="bg-brand-light/30 border border-brand-border p-6 rounded-3xl space-y-2">
-              <div className="w-10 h-10 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center mb-2 font-bold">
-                🎯
+            <div className="bg-brand-light/30 border border-brand-border p-6 rounded-xl space-y-2">
+              <div className="w-9 h-9 rounded-lg bg-brand-light text-primary border border-brand-border flex items-center justify-center mb-2">
+                <Target size={18} className="text-accent" />
               </div>
               <h3 className="font-serif text-base font-bold text-primary">1-on-1 Dedicated Focus</h3>
               <p className="text-xs text-brand-muted leading-relaxed">
@@ -289,9 +290,9 @@ export default function TherapiesLandingPage() {
               </p>
             </div>
 
-            <div className="bg-brand-light/30 border border-brand-border p-6 rounded-3xl space-y-2">
-              <div className="w-10 h-10 rounded-xl bg-blue-100 text-blue-700 flex items-center justify-center mb-2 font-bold">
-                📈
+            <div className="bg-brand-light/30 border border-brand-border p-6 rounded-xl space-y-2">
+              <div className="w-9 h-9 rounded-lg bg-brand-light text-primary border border-brand-border flex items-center justify-center mb-2">
+                <TrendingUp size={18} className="text-primary" />
               </div>
               <h3 className="font-serif text-base font-bold text-primary">Transparent Parent Involvement</h3>
               <p className="text-xs text-brand-muted leading-relaxed">

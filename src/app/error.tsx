@@ -16,11 +16,11 @@ export default function Error({
 
   return (
     <div className="min-h-screen bg-brand-light/40 flex items-center justify-center px-4 py-16">
-      <div className="max-w-lg w-full bg-white border border-brand-border rounded-3xl p-8 sm:p-10 text-center shadow-sm space-y-5">
-        <p className="text-xs font-bold uppercase tracking-widest text-secondary">
+      <div className="max-w-lg w-full bg-white border border-brand-border rounded-xl p-8 sm:p-10 text-center shadow-sm space-y-5">
+        <p className="text-xs font-semibold uppercase tracking-wider text-primary">
           Something went wrong
         </p>
-        <h1 className="font-serif text-2xl sm:text-3xl font-black text-primary">
+        <h1 className="font-serif text-2xl sm:text-3xl font-bold text-primary">
           Unable to load this page right now
         </h1>
         <p className="text-sm text-brand-muted leading-relaxed">
@@ -30,13 +30,13 @@ export default function Error({
           <button
             type="button"
             onClick={() => reset()}
-            className="btn-gradient px-6 py-3 rounded-full text-sm font-bold text-white shadow cursor-pointer"
+            className="px-6 py-3 rounded-xl text-sm font-bold bg-primary hover:bg-primary/95 text-white shadow-sm transition-all cursor-pointer"
           >
             Try Again
           </button>
           <Link
             href="/"
-            className="px-6 py-3 rounded-full text-sm font-bold border border-brand-border text-primary hover:bg-brand-light transition-colors"
+            className="px-6 py-3 rounded-xl text-sm font-semibold border border-brand-border text-primary hover:bg-brand-light transition-colors"
           >
             Go to Homepage
           </Link>

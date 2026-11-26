@@ -191,7 +191,7 @@ export default function CheckStatusPage() {
         throw new Error(data.error || 'Invalid VIP Code.');
       }
 
-      setVipSuccessMsg('🎉 VIP Code Verified! Consultation step unlocked.');
+      setVipSuccessMsg('VIP Code Verified: Consultation step unlocked.');
       
       // Update local record status
       setRecordData((prev: any) => ({

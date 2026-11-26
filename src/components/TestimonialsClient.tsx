@@ -29,7 +29,7 @@ export default function TestimonialsClient({ initialReviews }: { initialReviews:
         <div className="pt-2">
           <Link
             href="/leave-review"
-            className="btn-gradient px-6 py-3 rounded-full font-bold text-xs inline-flex items-center gap-2 shadow hover:scale-105 transition-all cursor-pointer"
+            className="px-6 py-3 rounded-xl bg-primary hover:bg-primary/95 text-white font-bold text-xs inline-flex items-center gap-2 shadow-sm transition-all"
           >
             <Quote size={14} />
             <span>Share Your Experience &amp; Leave a Review →</span>
@@ -42,13 +42,13 @@ export default function TestimonialsClient({ initialReviews }: { initialReviews:
   return (
     <>
       {/* Filters */}
-      <div className="flex justify-center gap-3 mb-12 flex-wrap">
+      <div className="flex justify-center gap-2.5 mb-12 flex-wrap">
         {['All', ...CITIES].map((city) => (
           <button
             key={city}
             type="button"
             onClick={() => setSelectedCity(city)}
-            className={`px-5 py-2.5 rounded-full text-sm font-bold shadow-sm transition-all border cursor-pointer ${
+            className={`px-4 py-2 rounded-lg text-sm font-medium transition-all border cursor-pointer ${
               selectedCity === city
                 ? 'bg-primary text-white border-primary'
                 : 'bg-white text-brand-dark border-brand-border hover:bg-brand-light'
@@ -66,17 +66,17 @@ export default function TestimonialsClient({ initialReviews }: { initialReviews:
           return (
             <article
               key={review.id}
-              className="bg-brand-light/20 p-8 rounded-2xl border border-brand-border flex flex-col justify-between hover:shadow-md transition-shadow text-left"
+              className="bg-brand-light/20 p-8 rounded-xl border border-brand-border flex flex-col justify-between hover:shadow-sm transition-shadow text-left"
             >
               <div>
                 <div className="flex items-center justify-between mb-4">
-                  <div className="flex gap-1 text-amber-400" aria-label={`${review.rating} out of 5 stars`}>
+                  <div className="flex gap-1 text-amber-500" aria-label={`${review.rating} out of 5 stars`}>
                     {[...Array(Math.min(5, Math.max(1, review.rating || 5)))].map((_, i) => (
                       <Star key={i} size={16} fill="currentColor" />
                     ))}
                   </div>
-                  <span className="text-xs font-bold text-accent px-2.5 py-1 bg-white border border-brand-border rounded-full flex items-center gap-1 select-none">
-                    <MapPin size={12} />
+                  <span className="text-xs font-medium text-brand-dark px-2.5 py-1 bg-white border border-brand-border rounded-md flex items-center gap-1 select-none">
+                    <MapPin size={12} className="text-primary" />
                     {review.city}
                   </span>
                 </div>
@@ -87,8 +87,8 @@ export default function TestimonialsClient({ initialReviews }: { initialReviews:
 
               <div className="border-t border-brand-border/60 pt-4 mt-auto">
                 <div className="flex items-center gap-3">
-                  <div className="w-12 h-12 rounded-full bg-white flex items-center justify-center text-xl border border-brand-border select-none">
-                    {isShadowTeacher ? '👩‍👦' : '👨‍👧'}
+                  <div className="w-10 h-10 rounded-xl bg-brand-light flex items-center justify-center font-serif font-bold text-primary text-sm border border-brand-border select-none">
+                    {(review.parent_name || 'P').trim().charAt(0).toUpperCase()}
                   </div>
                   <div>
                     <h2 className="font-serif font-bold text-primary text-base">

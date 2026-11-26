@@ -6,7 +6,7 @@ import { useRouter } from 'next/navigation';
 import { motion, AnimatePresence } from 'framer-motion';
 import confetti from 'canvas-confetti';
 import { 
-  CheckCircle, ArrowRight, User, Phone, Mail, MapPin, 
+  CheckCircle, CheckCircle2, ArrowRight, User, Phone, Mail, MapPin, 
   Sparkles, CreditCard, ShieldCheck, Heart, Info, AlertCircle, HelpCircle, Ticket
 } from 'lucide-react';
 
@@ -434,10 +434,10 @@ export default function ParentConsultationStep1() {
                     <motion.div 
                       initial={{ opacity: 0, y: -4 }}
                       animate={{ opacity: 1, y: 0 }}
-                      className="mt-2 p-3 bg-emerald-50 border border-emerald-200 text-emerald-800 rounded-xl text-xs font-bold flex items-center gap-2"
+                      className="mt-2 p-3 bg-emerald-50 border border-emerald-200 text-emerald-800 rounded-xl text-xs font-semibold flex items-center gap-2"
                     >
-                      <Sparkles size={16} className="text-emerald-600 flex-shrink-0" />
-                      <span>✨ VIP Access Code Applied! ₹99 Consultation Fee Waived (100% OFF).</span>
+                      <CheckCircle2 size={16} className="text-emerald-600 flex-shrink-0" />
+                      <span>VIP Access Code Applied: ₹99 Consultation Fee Waived (100% OFF).</span>
                     </motion.div>
                   )}
                   {isTherapyCodeEntered && (

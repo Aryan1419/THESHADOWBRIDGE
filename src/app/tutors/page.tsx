@@ -4,7 +4,7 @@ import React from 'react';
 import Link from 'next/link';
 import { motion } from 'framer-motion';
 import { 
-  Sparkles, CheckCircle2, Heart, BookOpen, Users, 
+  CheckCircle2, Heart, BookOpen, Users, 
   ArrowRight, ShieldCheck, Star, Calendar, Smile, Award, ClipboardCheck
 } from 'lucide-react';
 
@@ -71,20 +71,16 @@ export default function ForTutors() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
 
       {/* Hero Banner */}
-      <section className="relative pt-32 pb-16 lg:pt-40 lg:pb-20 overflow-hidden bg-gradient-to-b from-[#F7F5FC] to-white border-b border-brand-border">
-        <div className="absolute top-1/4 left-0 w-64 h-64 bg-secondary/5 rounded-full blur-3xl pointer-events-none"></div>
-        <div className="absolute bottom-10 right-0 w-80 h-80 bg-accent/5 rounded-full blur-3xl pointer-events-none"></div>
-        
+      <section className="relative pt-32 pb-16 lg:pt-40 lg:pb-20 overflow-hidden bg-[#F7F5FC] border-b border-brand-border">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
-          <div className="inline-flex items-center gap-2 px-3 py-1 bg-primary/10 text-primary rounded-full text-xs font-bold uppercase tracking-wider mb-4">
-            <Sparkles size={14} className="text-secondary" />
+          <div className="inline-flex items-center gap-1.5 px-3 py-1 bg-primary/10 text-primary rounded-md text-xs font-semibold mb-4">
             <span>Join Our Tutor Community</span>
           </div>
-          <h1 className="font-serif text-3xl sm:text-5xl font-black text-primary leading-tight max-w-4xl mx-auto">
-            The Best Opportunity For You!
+          <h1 className="font-serif text-3xl sm:text-5xl font-bold text-primary leading-tight max-w-4xl mx-auto">
+            Special Education &amp; Remedial Tutoring Network
           </h1>
           <p className="text-brand-muted text-base sm:text-lg max-w-2xl mx-auto mt-4 font-sans">
-            Become a certified Home Tutor. Connect with families looking for targeted, empathetic, and custom academic coaching.
+            Become a verified Home Tutor. Connect with families looking for targeted, empathetic, and custom academic coaching.
           </p>
         </div>
       </section>
@@ -99,8 +95,8 @@ export default function ForTutors() {
               
               {/* Teaching Career Description */}
               <div className="space-y-4">
-                <h2 className="font-serif text-2xl sm:text-3xl font-extrabold text-primary">
-                  Premium Home Tutoring Placements
+                <h2 className="font-serif text-2xl sm:text-3xl font-bold text-primary">
+                  Home Tutoring Placements
                 </h2>
                 <p className="text-brand-muted text-sm sm:text-base leading-relaxed">
                   Home Tutors at The Shadow Bridge go beyond conventional memorization techniques. We focus on building learning autonomy, structured understanding, and core subject confidence for students, particularly those who find fast-paced classroom settings overwhelming. We provide our tutors with direct placement opportunities and support frameworks to make every session impactful.
@@ -108,17 +104,17 @@ export default function ForTutors() {
               </div>
 
               {/* Subjects & Focus Areas */}
-              <div className="bg-brand-light/30 border border-brand-border rounded-3xl p-8 space-y-6">
+              <div className="bg-[#F7F5FC] border border-brand-border rounded-xl p-8 space-y-6">
                 <h3 className="font-serif text-xl font-bold text-primary flex items-center gap-2">
-                  <BookOpen className="text-secondary" size={22} />
-                  <span>Subjects & Support Areas</span>
+                  <BookOpen className="text-primary" size={22} />
+                  <span>Subjects &amp; Support Areas</span>
                 </h3>
                 <div className="grid grid-cols-1 gap-4">
                   {subjects.map((sub, idx) => {
                     const [title, desc] = sub.split(': ');
                     return (
                       <div key={idx} className="flex items-start gap-3">
-                        <CheckCircle2 size={18} className="text-secondary mt-0.5 flex-shrink-0" />
+                        <CheckCircle2 size={18} className="text-primary mt-0.5 flex-shrink-0" />
                         <div>
                           <strong className="text-brand-dark text-sm sm:text-base">{title}:</strong>
                           <span className="text-brand-muted text-sm sm:text-base pl-1">{desc}</span>
@@ -136,8 +132,8 @@ export default function ForTutors() {
                 </h3>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   {guidelines.map((guide, idx) => (
-                    <div key={idx} className="bg-white border border-brand-border p-6 rounded-2xl flex items-start gap-3 shadow-sm hover:shadow-md transition-shadow">
-                      <ClipboardCheck className="text-secondary mt-0.5 flex-shrink-0" size={20} />
+                    <div key={idx} className="bg-white border border-brand-border p-6 rounded-xl flex items-start gap-3 shadow-sm hover:shadow-md transition-shadow">
+                      <ClipboardCheck className="text-primary mt-0.5 flex-shrink-0" size={20} />
                       <p className="text-brand-dark text-sm font-semibold leading-relaxed">{guide}</p>
                     </div>
                   ))}
@@ -148,19 +144,19 @@ export default function ForTutors() {
 
             {/* Right Sidebar (4 Columns) */}
             <div className="lg:col-span-4">
-              <div className="bg-[#F7F5FC] border border-brand-border rounded-3xl p-6 sm:p-8 space-y-6 shadow-sm">
+              <div className="bg-[#F7F5FC] border border-brand-border rounded-xl p-6 sm:p-8 space-y-6 shadow-sm">
                 <div>
-                  <h3 className="font-serif text-xl font-black text-primary">
+                  <h3 className="font-serif text-xl font-bold text-primary">
                     Why Register With Us
                   </h3>
-                  <p className="text-brand-muted text-xs mt-1">Grow your teaching profile with premium clients.</p>
+                  <p className="text-brand-muted text-xs mt-1">Remedial teaching opportunities and verified families.</p>
                 </div>
 
                 <div className="space-y-6">
                   {benefits.map((benefit, idx) => (
                     <div key={idx} className="space-y-1.5 border-b border-brand-border/60 last:border-b-0 pb-4 last:pb-0">
                       <div className="flex items-center gap-2 text-primary font-bold text-sm sm:text-base">
-                        <span className="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+                        <span className="w-1.5 h-1.5 rounded-full bg-primary"></span>
                         <span>{benefit.title}</span>
                       </div>
                       <p className="text-brand-muted text-xs sm:text-sm leading-relaxed pl-3.5">
@@ -177,10 +173,10 @@ export default function ForTutors() {
       </section>
 
       {/* Related Resources Section */}
-      <section className="py-12 bg-purple-50/40 border-t border-brand-border/80">
+      <section className="py-12 bg-white border-t border-brand-border">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
           <div className="text-center max-w-xl mx-auto space-y-2">
-            <span className="text-xs font-bold text-secondary uppercase tracking-wider bg-pink-100 px-3 py-1 rounded-full border border-pink-200">
+            <span className="text-xs font-semibold text-primary bg-primary/10 px-3 py-1 rounded-md">
               Parent &amp; Educator Guides
             </span>
             <h2 className="font-serif text-2xl font-bold text-primary">
@@ -191,9 +187,9 @@ export default function ForTutors() {
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
             <Link
               href="/resources/home-tutor-vs-shadow-teacher"
-              className="p-5 rounded-2xl bg-white border border-brand-border hover:border-primary/40 hover:shadow-md transition-all space-y-2 group"
+              className="p-5 rounded-xl bg-white border border-brand-border hover:border-primary/40 hover:shadow-md transition-all space-y-2 group"
             >
-              <h3 className="font-serif text-base font-bold text-primary group-hover:text-secondary transition-colors">
+              <h3 className="font-serif text-base font-bold text-primary group-hover:text-primary transition-colors">
                 Home Tutor vs Shadow Teacher
               </h3>
               <p className="text-xs text-gray-600 leading-relaxed">
@@ -206,9 +202,9 @@ export default function ForTutors() {
 
             <Link
               href="/resources/professional-vetting-process"
-              className="p-5 rounded-2xl bg-white border border-brand-border hover:border-primary/40 hover:shadow-md transition-all space-y-2 group"
+              className="p-5 rounded-xl bg-white border border-brand-border hover:border-primary/40 hover:shadow-md transition-all space-y-2 group"
             >
-              <h3 className="font-serif text-base font-bold text-primary group-hover:text-secondary transition-colors">
+              <h3 className="font-serif text-base font-bold text-primary group-hover:text-primary transition-colors">
                 Educator Qualifications &amp; Vetting
               </h3>
               <p className="text-xs text-gray-600 leading-relaxed">
@@ -223,10 +219,10 @@ export default function ForTutors() {
       </section>
 
       {/* Large CTA Section */}
-      <section className="py-16 bg-gradient-to-b from-white to-[#F7F5FC] text-center border-t border-brand-border">
+      <section className="py-16 bg-[#F7F5FC] text-center border-t border-brand-border">
         <div className="max-w-4xl mx-auto px-4 space-y-6">
-          <h2 className="font-serif text-3xl sm:text-4xl font-black text-primary">
-            Ready to Accelerate Your Tutoring Career?
+          <h2 className="font-serif text-3xl sm:text-4xl font-bold text-primary">
+            Ready to Apply as a Home Tutor?
           </h2>
           <p className="text-brand-muted text-base max-w-xl mx-auto leading-relaxed">
             Apply as a home tutor today. Standardized schedules, supportive mentorship, and premium placement rates are waiting for you.
@@ -234,7 +230,7 @@ export default function ForTutors() {
           <div className="pt-2">
             <Link
               href="/register/tutor"
-              className="px-10 py-4 btn-gradient text-white font-bold text-lg rounded-full inline-flex items-center gap-2 hover:scale-105 active:scale-95 transition-all shadow-lg"
+              className="px-8 py-3.5 bg-primary hover:bg-primary/95 text-white font-bold text-base rounded-xl inline-flex items-center gap-2 transition-all shadow-sm"
             >
               Register as a Tutor
               <ArrowRight size={20} />

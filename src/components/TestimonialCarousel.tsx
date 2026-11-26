@@ -94,7 +94,7 @@ export default function TestimonialCarousel() {
     return (
       <div className="py-12 flex flex-col items-center justify-center">
         <div className="w-8 h-8 border-4 border-primary border-t-transparent rounded-full animate-spin mb-3"></div>
-        <p className="text-xs text-brand-muted uppercase font-bold tracking-wider">Loading reviews...</p>
+        <p className="text-xs text-brand-muted font-medium">Loading reviews...</p>
       </div>
     );
   }
@@ -154,8 +154,8 @@ export default function TestimonialCarousel() {
               </div>
               
               <div className="flex items-center gap-3 border-t border-brand-border/60 pt-4 mt-auto">
-                <div className="w-12 h-12 rounded-full bg-brand-light flex items-center justify-center text-xl border border-brand-border shadow-inner select-none">
-                  {isShadowTeacher ? '👩‍👦' : '👨‍👧'}
+                <div className="w-10 h-10 rounded-xl bg-brand-light flex items-center justify-center font-serif font-bold text-primary text-sm border border-brand-border select-none">
+                  {(t.parent_name || 'P').trim().charAt(0).toUpperCase()}
                 </div>
                 <div className="text-left">
                   <h3 className="font-serif font-bold text-primary text-base">
@@ -200,8 +200,8 @@ export default function TestimonialCarousel() {
             </div>
             
             <div className="flex items-center gap-3 border-t border-brand-border/60 pt-4 mt-auto">
-              <div className="w-12 h-12 rounded-full bg-brand-light flex items-center justify-center text-xl border border-brand-border">
-                {testimonials[index].service_type === 'Shadow Teacher' ? '👩‍👦' : '👨‍👧'}
+              <div className="w-10 h-10 rounded-xl bg-brand-light flex items-center justify-center font-serif font-bold text-primary text-sm border border-brand-border select-none">
+                {(testimonials[index].parent_name || 'P').trim().charAt(0).toUpperCase()}
               </div>
               <div className="text-left">
                 <h3 className="font-serif font-bold text-primary text-base">

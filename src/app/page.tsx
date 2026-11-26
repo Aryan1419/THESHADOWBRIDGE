@@ -55,29 +55,29 @@ export default function Home() {
   // 5 Feature Cards
   const features = [
     {
-      icon: <Heart className="text-secondary" size={24} />,
-      title: "Personalized Consultation",
-      desc: "Our lead mentors assess your child's specific academic, psychological, and behavioral needs to construct an individualized support blueprint."
+      icon: <ShieldCheck className="text-primary" size={22} />,
+      title: "Child Assessment & IEP Blueprint",
+      desc: "Our lead mentors assess your child's specific academic, behavioral, and sensory needs before designing an individualized support plan."
     },
     {
-      icon: <ShieldCheck className="text-primary" size={24} />,
-      title: "Trained & Verified Professionals",
-      desc: "Every shadow teacher and home tutor is carefully vetted, background-verified, and selected for their pedagogical expertise and empathy."
+      icon: <CheckCircle2 className="text-primary" size={22} />,
+      title: "Screened & Verified Educators",
+      desc: "Every shadow teacher and home tutor is vetted through identity checks, reference verification, and pedagogical screening."
     },
     {
-      icon: <GraduationCap className="text-secondary" size={24} />,
-      title: "Continuous Training & Support",
-      desc: "We provide regular upskilling sessions, behavioral therapy training, and mentor supervision to ensure our teachers deliver top-quality assistance."
+      icon: <GraduationCap className="text-primary" size={22} />,
+      title: "Continuous Clinical Mentorship",
+      desc: "Educators receive regular case supervision, behavioral management guidance, and mentor check-ins led by Pratibha Mishra."
     },
     {
-      icon: <Compass className="text-primary" size={24} />,
-      title: "Child-Centered Approach",
-      desc: "We prioritize your child's pace, emotional well-being, and individual strengths, focusing on building long-term learning autonomy."
+      icon: <Compass className="text-primary" size={22} />,
+      title: "Collaborative Classroom Integration",
+      desc: "We coordinate with school counselors, class teachers, and therapists to ensure cohesive support aligned with school routines."
     },
     {
-      icon: <CheckCircle2 className="text-secondary" size={24} />,
-      title: "Transparent & Reliable Service",
-      desc: "Expect detailed weekly developmental tracking reports, direct lines of communication, and prompt support updates."
+      icon: <Clock className="text-primary" size={22} />,
+      title: "Transparent Weekly Progress Logs",
+      desc: "Parents receive regular developmental tracking updates, direct lines of communication, and responsive coordinator support."
     }
   ];
 
@@ -89,27 +89,27 @@ export default function Home() {
     {
       number: "01",
       title: "Book Consultation (₹99)",
-      desc: "Schedule a comprehensive initial assessment video or phone session with our Lead Mentor to discuss your child's requirements."
+      desc: "Schedule a comprehensive initial assessment video or phone session with our Lead Mentor to discuss your child's learning and school requirements."
     },
     {
       number: "02",
-      title: "Register",
-      desc: "Submit detailed child history, academic challenges, and school environment details through our secure portal."
+      title: "Intake & Profile Details",
+      desc: "Submit your child's developmental background, academic challenges, and school guidelines through our secure parent portal."
     },
     {
       number: "03",
-      title: "We Find the Right Match",
-      desc: "Our screening algorithm and experts shortlist 2-3 trained educators best suited for your child's personality and requirements."
+      title: "Candidate Matching & Selection",
+      desc: "Our mentors shortlist 2-3 trained educators best suited for your child's profile, location, and specific classroom environment."
     },
     {
       number: "04",
-      title: "Training & Onboarding",
-      desc: "We customize our educator's training to align with your child's school guidelines, routine, and individualized program."
+      title: "School Orientation & Training",
+      desc: "We align educator training with your child's individualized education plan (IEP) and school classroom rules."
     },
     {
       number: "05",
-      title: "Ongoing Support",
-      desc: "Benefit from continuous progress reviews, founder mentoring check-ins, and flexible substitutes when needed."
+      title: "Supervised Placement & Support",
+      desc: "Benefit from continuous progress reviews, founder mentoring check-ins, and replacement educator coverage if required."
     }
   ];
 
@@ -117,21 +117,21 @@ export default function Home() {
   const services = [
     {
       title: "For Parents & Students",
-      desc: "Find experienced, compassionate Shadow Teachers and Home Tutors specialized in special needs support and individual tutoring plans.",
+      desc: "Find trained, verified Shadow Teachers and Home Tutors specialized in Autism, ADHD, and personalized learning support.",
       link: "/register/parent",
-      btnText: "Register Now"
+      btnText: "Register as Parent"
     },
     {
       title: "For Shadow Teachers",
-      desc: "Join our verified professional network, receive continuous training, and connect with families needing classroom integration support.",
+      desc: "Join our professional educator network, receive continuous clinical supervision, and support inclusive classroom placements.",
       link: "/register/shadow-teacher",
-      btnText: "Register Now"
+      btnText: "Apply as Shadow Teacher"
     },
     {
       title: "For Home Tutors",
-      desc: "Become a part of our trusted, premium educator community. Teach students with personalized focus and make a meaningful impact.",
+      desc: "Provide structured, 1-on-1 academic tutoring for neurodivergent learners in home environments with clinical guidance.",
       link: "/register/tutor",
-      btnText: "Register Now"
+      btnText: "Apply as Home Tutor"
     }
   ];
 
@@ -140,52 +140,45 @@ export default function Home() {
       <Navbar />
 
       {/* Hero Section */}
-      <section className="relative pt-28 pb-14 lg:pt-36 lg:pb-20 overflow-hidden bg-gradient-to-b from-[#F7F5FC] to-white">
-        {/* Soft Background shapes */}
-        <div className="absolute top-1/4 left-0 w-72 h-72 bg-secondary/5 rounded-full blur-3xl pointer-events-none"></div>
-        <div className="absolute bottom-10 right-0 w-96 h-96 bg-accent/5 rounded-full blur-3xl pointer-events-none"></div>
-
+      <section className="relative pt-28 pb-14 lg:pt-36 lg:pb-20 overflow-hidden bg-brand-light/40 border-b border-brand-border">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-center">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
             
             {/* Left Column Text */}
             <div className="lg:col-span-6 space-y-5 text-center lg:text-left">
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 text-primary text-xs font-semibold">
-                <Sparkles size={14} className="text-secondary" />
-                <span>Empowering Children to Blossom</span>
+              <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-white border border-brand-border text-primary text-xs font-medium">
+                <ShieldCheck size={14} className="text-accent shrink-0" />
+                <span>Special Education &amp; Classroom Integration • Delhi NCR &amp; Metros</span>
               </div>
               
-              <h1 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-black text-primary leading-[1.15]">
-                Exceptional Support. <br className="hidden sm:inline" />
-                <span className="text-gradient">Empowered Learning.</span> <br />
-                Independent Futures.
+              <h1 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-primary leading-[1.18]">
+                Dedicated Shadow Teachers &amp; Home Tutors for Special Learning Needs
               </h1>
               
               <p className="text-brand-muted text-base sm:text-lg max-w-xl mx-auto lg:mx-0 leading-relaxed font-sans">
-                Connecting families with professionally trained Shadow Teachers and Home Tutors who provide the right support, guidance, and care every child deserves.
+                Connecting families with vetted, professionally supervised educators who support children with Autism, ADHD, Down Syndrome, and learning differences in classrooms and at home.
               </p>
 
               {/* Primary Action Buttons */}
               <div className="pt-2">
                 <div className="flex flex-col sm:flex-row gap-3.5 justify-center lg:justify-start">
                   <Button
-                    variant="outline"
-                    size="lg"
-                    href="/services"
-                    icon={<Compass size={20} className="text-primary" />}
-                    className="tracking-wide"
-                  >
-                    Explore Services
-                  </Button>
-
-                  <Button
                     variant="primary"
                     size="lg"
                     href="/book"
-                    icon={<PhoneCall size={18} className="text-accent" />}
+                    icon={<PhoneCall size={18} />}
                     className="font-bold"
                   >
                     Book Consultation (₹99)
+                  </Button>
+
+                  <Button
+                    variant="outline"
+                    size="lg"
+                    href="/services"
+                    icon={<Compass size={18} className="text-primary" />}
+                  >
+                    Explore Services
                   </Button>
                 </div>
               </div>
@@ -194,9 +187,7 @@ export default function Home() {
             {/* Right Column Image */}
             <div className="lg:col-span-6 relative flex justify-center lg:justify-end">
               <div className="relative w-full max-w-[480px] h-[360px] sm:h-[460px]">
-                {/* Visual Frame */}
-                <div className="absolute inset-0 bg-gradient-to-tr from-primary to-secondary rounded-3xl transform rotate-3 scale-[1.02] opacity-20"></div>
-                <div className="absolute inset-0 bg-white rounded-3xl overflow-hidden shadow-2xl border border-brand-border">
+                <div className="w-full h-full bg-white rounded-2xl overflow-hidden shadow-sm border border-brand-border">
                   <Image
                     src="/images/teacher_child.png"
                     alt="Special Needs Home Tutor assisting student with inclusive learning in home setting"
@@ -208,21 +199,16 @@ export default function Home() {
                   />
                 </div>
 
-                {/* Floating Experience Card */}
-                <motion.div
-                  initial={{ opacity: 0, y: 30 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  transition={{ delay: 0.5, duration: 0.6 }}
-                  className="absolute -bottom-4 left-2 sm:-bottom-6 sm:left-[-30px] bg-white p-4 sm:p-5 rounded-2xl border border-brand-border shadow-xl flex items-center gap-3 sm:gap-3.5 max-w-[250px] sm:max-w-[280px]"
-                >
-                  <div className="p-3 bg-gradient-to-br from-primary to-secondary rounded-xl text-white">
-                    <Award size={24} className="text-accent" />
+                {/* Grounded Experience Card */}
+                <div className="absolute -bottom-4 left-4 sm:-bottom-5 sm:left-4 bg-white p-4 sm:p-5 rounded-xl border border-brand-border shadow-md flex items-center gap-3.5 max-w-[280px]">
+                  <div className="p-2.5 bg-brand-light rounded-lg text-primary border border-brand-border shrink-0">
+                    <Award size={22} className="text-accent" />
                   </div>
                   <div>
-                    <h2 className="font-serif font-black text-primary text-lg leading-none">11+ Years</h2>
-                    <p className="text-xs text-brand-muted font-medium mt-1">Experience in Special Education & Child Support.</p>
+                    <div className="font-serif font-bold text-primary text-base leading-none">11+ Years Experience</div>
+                    <p className="text-xs text-brand-muted font-normal mt-1 leading-snug">In Special Education &amp; Child Support Mentorship</p>
                   </div>
-                </motion.div>
+                </div>
               </div>
             </div>
 
@@ -231,102 +217,91 @@ export default function Home() {
       </section>
 
       {/* Trust Bar */}
-      <section className="py-6 sm:py-8 bg-brand-light border-y border-brand-border text-center">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-2">
-          <p className="text-primary font-serif text-lg sm:text-xl font-bold flex flex-wrap items-center justify-center gap-2">
-            <span className="text-secondary font-black">✓</span> Trusted by Parents in Delhi NCR, Mumbai, Ahmedabad, Hyderabad, Bangalore &amp; Pune
-          </p>
-          <p className="text-primary font-serif text-base sm:text-lg font-bold flex flex-wrap items-center justify-center gap-2">
-            <span className="text-secondary font-black">✓</span> 1000+ Consultations &amp; Placements
-          </p>
+      <section className="py-5 sm:py-6 bg-brand-light/60 border-y border-brand-border text-center">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-8 text-xs sm:text-sm text-brand-dark">
+          <div className="flex items-center gap-2">
+            <span className="text-accent font-bold">✓</span>
+            <span>Serving families across Delhi NCR, Mumbai, Ahmedabad, Hyderabad, Bangalore &amp; Pune</span>
+          </div>
+          <div className="hidden sm:block text-brand-border">•</div>
+          <div className="flex items-center gap-2">
+            <span className="text-accent font-bold">✓</span>
+            <span>1000+ Consultations &amp; Educator Placements</span>
+          </div>
         </div>
       </section>
 
       {/* Feature Highlights Section */}
-      <section className="py-20 bg-white">
+      <section className="py-16 sm:py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center max-w-3xl mx-auto mb-16">
-            <h2 className="font-serif text-3xl sm:text-4xl font-extrabold text-primary mb-4">
-              Why Parents Trust The Shadow Bridge
+          <div className="text-center max-w-3xl mx-auto mb-14">
+            <h2 className="font-serif text-3xl sm:text-4xl font-bold text-primary mb-3">
+              Why Parents Choose The Shadow Bridge
             </h2>
             <p className="text-brand-muted text-base sm:text-lg">
-              We go beyond matching teachers. We design inclusive futures with qualified, continuous supervision and deep educational expertise.
+              Structured educator matching, continuous clinical supervision, and child-centered learning support.
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
             {features.map((feat, idx) => (
-              <motion.div
+              <div
                 key={idx}
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.5, delay: idx * 0.1 }}
-                className="bg-brand-light/40 border border-brand-border p-8 rounded-2xl hover:bg-white hover:shadow-lg transition-all duration-300 group"
+                className="bg-brand-light/30 border border-brand-border p-7 rounded-xl hover:border-primary/40 hover:bg-white transition-colors"
               >
-                <div className="p-3.5 bg-white rounded-xl w-fit shadow-sm border border-brand-border group-hover:scale-110 transition-transform mb-6">
+                <div className="w-10 h-10 bg-white rounded-lg border border-brand-border flex items-center justify-center mb-5 shadow-2xs">
                   {feat.icon}
                 </div>
-                <h3 className="font-serif font-bold text-primary text-xl mb-3">
+                <h3 className="font-serif font-bold text-primary text-lg mb-2">
                   {feat.title}
                 </h3>
-                <p className="text-brand-muted text-sm sm:text-base leading-relaxed">
+                <p className="text-brand-muted text-sm leading-relaxed font-sans">
                   {feat.desc}
                 </p>
-              </motion.div>
+              </div>
             ))}
           </div>
         </div>
       </section>
 
       {/* Cities Section */}
-      <section className="py-20 bg-primary text-white relative overflow-hidden">
-        <div className="absolute top-0 right-0 w-80 h-80 bg-secondary/15 rounded-full blur-3xl pointer-events-none"></div>
-        <div className="absolute bottom-0 left-0 w-80 h-80 bg-accent/10 rounded-full blur-3xl pointer-events-none"></div>
-
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-          <div className="text-center max-w-3xl mx-auto mb-16">
-            <h2 className="font-serif text-3xl sm:text-4xl font-black mb-4">
-              We Serve in Major Cities
+      <section className="py-16 sm:py-20 bg-primary text-white">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center max-w-3xl mx-auto mb-14">
+            <h2 className="font-serif text-3xl sm:text-4xl font-bold mb-3">
+              Operational Across 6 Indian Metros
             </h2>
             <p className="text-white/80 text-base sm:text-lg">
-              Our verified special needs educators and academic home tutors are active locally, working in partnership with top schools.
+              Our verified special needs educators and academic home tutors are active locally, coordinating directly with school teams.
             </p>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto">
             {cities.map((city, idx) => (
-              <motion.div
+              <div
                 key={idx}
-                initial={{ opacity: 0, scale: 0.95 }}
-                whileInView={{ opacity: 1, scale: 1 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.5, delay: idx * 0.15 }}
-                className="w-full bg-white/10 backdrop-blur-sm border border-white/10 p-8 rounded-2xl text-center flex flex-col items-center justify-center min-h-[200px] hover:bg-white/15 transition-all group animate-fade-in"
+                className="w-full bg-white/10 border border-white/10 p-6 rounded-xl text-left flex flex-col justify-between min-h-[160px] hover:bg-white/15 transition-colors"
               >
-                <div className="text-5xl mb-4 group-hover:scale-110 transition-transform select-none">
-                  {city.skyline}
-                </div>
                 <div>
+                  <div className="text-xs text-accent font-semibold tracking-wide mb-1.5">{city.skyline}</div>
                   <h3 className="font-serif text-2xl font-bold text-white mb-2">{city.name}</h3>
                   <p className="text-white/80 text-sm leading-relaxed">{city.desc}</p>
                 </div>
-              </motion.div>
+              </div>
             ))}
           </div>
         </div>
       </section>
 
       {/* About Section */}
-      <section className="py-20 bg-white overflow-hidden">
+      <section className="py-16 sm:py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
             
             {/* Founder Image Column */}
             <div className="lg:col-span-5 flex justify-center">
               <div className="relative w-full max-w-[380px] h-[450px]">
-                <div className="absolute inset-0 border-2 border-accent rounded-3xl transform -rotate-3 translate-x-2 translate-y-2"></div>
-                <div className="absolute inset-0 bg-brand-light rounded-3xl overflow-hidden shadow-xl">
+                <div className="w-full h-full bg-brand-light rounded-2xl overflow-hidden shadow-sm border border-brand-border">
                   <Image
                     src="/images/founder_pratibha.jpg"
                     alt="Pratibha Mishra - Founder & Lead Educational Mentor at The Shadow Bridge"
@@ -336,30 +311,29 @@ export default function Home() {
                   />
                 </div>
                 {/* Floating Card */}
-                <div className="absolute -bottom-6 left-1/2 -translate-x-1/2 bg-white px-6 py-4 rounded-xl border border-brand-border shadow-lg text-center w-[90%]">
-                  <h3 className="font-serif font-black text-primary text-base">Pratibha Mishra</h3>
-                  <p className="text-xs text-accent font-bold mb-1">Founder & Lead Mentor</p>
-                  <p className="text-xs text-brand-muted font-medium">11+ Years in Special Education & Shadow Teacher Support</p>
+                <div className="absolute -bottom-5 left-4 right-4 bg-white p-4 rounded-xl border border-brand-border shadow-md text-center">
+                  <div className="font-serif font-bold text-primary text-base">Pratibha Mishra</div>
+                  <p className="text-xs text-accent font-semibold">Founder &amp; Lead Educational Mentor</p>
+                  <p className="text-xs text-brand-muted mt-0.5">11+ Years in Special Education &amp; Child Psychological Support</p>
                 </div>
               </div>
             </div>
 
             {/* Content Column */}
             <div className="lg:col-span-7 space-y-6">
-              <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-accent/10 text-accent text-sm font-semibold">
-                <Heart size={16} className="text-secondary" />
-                <span>Our Leadership</span>
+              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-lg bg-brand-light border border-brand-border text-primary text-xs font-semibold">
+                <span>Educational Leadership</span>
               </div>
-              <h2 className="font-serif text-3xl sm:text-4xl font-extrabold text-primary leading-tight">
+              <h2 className="font-serif text-3xl sm:text-4xl font-bold text-primary leading-tight">
                 Guided by Experience. <br />
-                Driven by Compassion.
+                Committed to Inclusive Learning.
               </h2>
               <p className="text-brand-muted text-base sm:text-lg leading-relaxed font-sans">
-                At The Shadow Bridge, our mission is built on the belief that every child can learn and grow when given the correct support system. Founded and led by <strong>Pratibha Mishra</strong> (Founder & Lead Mentor), who brings 11+ years of experience along with diplomas in <strong>Child Psychology</strong>, <strong>School Counselling</strong>, and <strong>Special Education</strong>, we align educators, parents, and school ecosystems together to construct an optimal developmental pathway.
+                At The Shadow Bridge, our mission is built on the belief that every child can learn and grow when given the correct support system. Founded and led by <strong>Pratibha Mishra</strong>, who brings 11+ years of special education practice along with diplomas in <strong>Child Psychology</strong>, <strong>School Counselling</strong>, and <strong>Special Education</strong>, we align educators, parents, and school ecosystems to construct an optimal developmental pathway.
               </p>
               
               {/* Bullet Points */}
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5 pt-2">
                 {[
                   "Diploma in Child Psychology",
                   "Diploma in School Counselling",
@@ -369,19 +343,19 @@ export default function Home() {
                   "Individualized Child Support Blueprints"
                 ].map((bullet, idx) => (
                   <div key={idx} className="flex items-start gap-2.5">
-                    <CheckCircle2 size={18} className="text-secondary mt-0.5 flex-shrink-0" />
-                    <span className="text-brand-dark text-sm sm:text-base font-semibold">{bullet}</span>
+                    <CheckCircle2 size={16} className="text-accent mt-0.5 shrink-0" />
+                    <span className="text-brand-dark text-sm sm:text-base font-medium">{bullet}</span>
                   </div>
                 ))}
               </div>
 
-              <div className="pt-4">
+              <div className="pt-2">
                 <Link
                   href="/about"
-                  className="inline-flex items-center gap-2 text-primary font-bold hover:text-secondary transition-colors"
+                  className="inline-flex items-center gap-2 text-primary font-bold hover:text-accent transition-colors"
                 >
-                  <span>Learn more about our journey</span>
-                  <ArrowRight size={18} />
+                  <span>Learn more about our educational approach</span>
+                  <ArrowRight size={16} />
                 </Link>
               </div>
             </div>
@@ -391,14 +365,14 @@ export default function Home() {
       </section>
 
       {/* How It Works Section */}
-      <section className="py-14 sm:py-16 bg-brand-light/30 border-y border-brand-border">
+      <section className="py-16 sm:py-20 bg-brand-light/30 border-y border-brand-border">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center max-w-3xl mx-auto mb-10 sm:mb-12">
-            <h2 className="font-serif text-3xl sm:text-4xl font-extrabold text-primary mb-3">
-              How It Works
+          <div className="text-center max-w-3xl mx-auto mb-12 sm:mb-14">
+            <h2 className="font-serif text-3xl sm:text-4xl font-bold text-primary mb-3">
+              Our 5-Step Placement Process
             </h2>
             <p className="text-brand-muted text-base sm:text-lg">
-              Our 5-step process ensures a seamless journey from the initial consultation to continuous classroom support.
+              A structured process from initial consultation through educator training and weekly classroom progress reviews.
             </p>
           </div>
 
@@ -416,34 +390,30 @@ export default function Home() {
                     <div className="hidden lg:block lg:w-1/2"></div>
 
                     {/* Content Box with attached overlapping circle */}
-                    <motion.div
-                      initial={{ opacity: 0, x: isEven ? -40 : 40 }}
-                      whileInView={{ opacity: 1, x: 0 }}
-                      viewport={{ once: true, margin: "-100px" }}
-                      transition={{ duration: 0.5 }}
-                      className="relative w-full lg:w-[46%] bg-white p-6 sm:p-8 rounded-2xl border border-brand-border shadow-sm mt-6 lg:mt-0 hover:shadow-md transition-shadow"
+                    <div
+                      className="relative w-full lg:w-[46%] bg-white p-6 sm:p-7 rounded-xl border border-brand-border shadow-xs mt-6 lg:mt-0"
                     >
-                      {/* Circle Node indicator overlapping card's edge */}
-                      <div className={`absolute -top-5 left-6 ${isEven ? 'lg:-right-5 lg:left-auto lg:top-8' : 'lg:-left-5 lg:top-8'} w-10 h-10 bg-gradient-to-r from-primary to-secondary text-white rounded-full flex items-center justify-center font-bold text-sm ring-4 ring-white shadow-md z-20`}>
+                      {/* Step Number indicator */}
+                      <div className={`absolute -top-4 left-6 ${isEven ? 'lg:-right-4 lg:left-auto lg:top-7' : 'lg:-left-4 lg:top-7'} w-8 h-8 bg-primary text-white rounded-lg flex items-center justify-center font-bold text-xs ring-4 ring-white shadow-xs z-20 tabular-nums`}>
                         {step.number}
                       </div>
 
-                      <h3 className="font-serif font-black text-primary text-xl mb-2 flex items-center gap-2">
+                      <h3 className="font-serif font-bold text-primary text-lg mb-2">
                         {step.title}
                       </h3>
                       {idx === 1 && (
-                        <p className="text-xs text-accent font-semibold mb-2">
+                        <p className="text-xs text-accent font-medium mb-2">
                           Unlocks automatically once your consultation is marked complete
                         </p>
                       )}
-                      <p className="text-brand-muted text-sm sm:text-base leading-relaxed">
+                      <p className="text-brand-muted text-sm leading-relaxed font-sans">
                         {step.desc}
                       </p>
                       {idx === 0 && (
                         <div className="mt-4">
                           <Link
                             href="/book"
-                            className="inline-flex items-center gap-1.5 text-secondary text-sm font-bold hover:underline"
+                            className="inline-flex items-center gap-1.5 text-primary text-sm font-semibold hover:underline"
                           >
                             <span>Book Consultation now</span>
                             <ArrowRight size={14} />
@@ -453,15 +423,15 @@ export default function Home() {
                       {idx === 1 && (
                         <div className="mt-4">
                           <div
-                            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-brand-light border border-brand-border text-xs font-semibold text-brand-muted cursor-default select-none"
+                            className="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg bg-brand-light border border-brand-border text-xs font-medium text-brand-muted cursor-default select-none"
                             aria-label="Available after Step 1"
                           >
-                            <Lock size={13} className="text-brand-muted" />
+                            <Lock size={12} className="text-brand-muted" />
                             <span>Available after Step 1</span>
                           </div>
                         </div>
                       )}
-                    </motion.div>
+                    </div>
                   </div>
                 );
               })}
@@ -471,40 +441,40 @@ export default function Home() {
       </section>
 
       {/* Quick Explore Section (Contained subtle block) */}
-      <section className="py-6 sm:py-8 bg-white/60 border-b border-brand-border/60">
+      <section className="py-5 sm:py-6 bg-white border-b border-brand-border">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="bg-brand-light/40 border border-brand-border/60 rounded-2xl py-4 px-4 sm:px-6 max-w-4xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3 shadow-xs">
-            <span className="text-xs font-bold text-brand-muted uppercase tracking-wider shrink-0">
-              Quick Explore:
+          <div className="bg-brand-light/40 border border-brand-border rounded-xl py-3.5 px-4 sm:px-6 max-w-4xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3 shadow-2xs">
+            <span className="text-xs font-semibold text-brand-muted shrink-0">
+              Quick explore by service:
             </span>
             <div className="flex flex-wrap items-center justify-center gap-2 sm:gap-2.5">
               <Link
                 href="/shadow-teachers"
-                className="px-3.5 py-1.5 rounded-full bg-white border border-brand-border text-primary hover:border-primary hover:bg-primary/5 text-xs font-extrabold transition-all flex items-center gap-1.5 shadow-2xs"
+                className="px-3 py-1 rounded-lg bg-white border border-brand-border text-primary hover:border-primary text-xs font-semibold transition-colors flex items-center gap-1.5"
               >
-                <Users size={14} className="text-secondary" />
+                <Users size={14} className="text-accent" />
                 <span>Shadow Teachers</span>
               </Link>
               <Link
                 href="/tutors"
-                className="px-3.5 py-1.5 rounded-full bg-white border border-brand-border text-primary hover:border-primary hover:bg-primary/5 text-xs font-extrabold transition-all flex items-center gap-1.5 shadow-2xs"
+                className="px-3 py-1 rounded-lg bg-white border border-brand-border text-primary hover:border-primary text-xs font-semibold transition-colors flex items-center gap-1.5"
               >
                 <GraduationCap size={14} className="text-primary" />
                 <span>Home Tutors</span>
               </Link>
               <Link
                 href="/therapies"
-                className="px-3.5 py-1.5 rounded-full bg-white border border-brand-border text-primary hover:border-primary hover:bg-primary/5 text-xs font-extrabold transition-all flex items-center gap-1.5 shadow-2xs"
+                className="px-3 py-1 rounded-lg bg-white border border-brand-border text-primary hover:border-primary text-xs font-semibold transition-colors flex items-center gap-1.5"
               >
-                <Heart size={14} className="text-secondary" />
+                <Heart size={14} className="text-accent" />
                 <span>Therapy Sessions</span>
-                <span className="bg-secondary/15 text-secondary text-2xs font-black px-1.5 py-0.5 rounded-full">Delhi NCR</span>
+                <span className="bg-brand-light text-primary text-2xs font-semibold px-1.5 py-0.5 rounded border border-brand-border">Delhi NCR</span>
               </Link>
               <Link
                 href="/schools"
-                className="px-3.5 py-1.5 rounded-full bg-white border border-brand-border text-primary hover:border-primary hover:bg-primary/5 text-xs font-extrabold transition-all flex items-center gap-1.5 shadow-2xs"
+                className="px-3 py-1 rounded-lg bg-white border border-brand-border text-primary hover:border-primary text-xs font-semibold transition-colors flex items-center gap-1.5"
               >
-                <BookOpen size={14} className="text-accent" />
+                <BookOpen size={14} className="text-primary" />
                 <span>For Schools</span>
               </Link>
             </div>
@@ -513,57 +483,56 @@ export default function Home() {
       </section>
 
       {/* Services Section */}
-      <section className="py-20 bg-white">
+      <section className="py-16 sm:py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center max-w-3xl mx-auto mb-16">
-            <h2 className="font-serif text-3xl sm:text-4xl font-extrabold text-primary mb-4">
-              Services Tailored for Every Need
+          <div className="text-center max-w-3xl mx-auto mb-14">
+            <h2 className="font-serif text-3xl sm:text-4xl font-bold text-primary mb-3">
+              Services Structured for Every Learning Goal
             </h2>
             <p className="text-brand-muted text-base sm:text-lg">
               We connect parents with trained professionals, and provide educators with rewarding community placements.
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8">
             {services.map((srv, idx) => (
-              <motion.div
+              <div
                 key={idx}
-                whileHover={{ y: -8, scale: 1.01 }}
-                className="bg-white rounded-2xl border border-brand-border shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between overflow-hidden"
+                className="bg-white rounded-xl border border-brand-border p-7 shadow-2xs hover:border-primary/40 transition-colors flex flex-col justify-between"
               >
-                <div className="p-8">
-                  <div className="p-3 bg-brand-light rounded-2xl w-fit mb-6 text-primary">
-                    {idx === 0 ? <Users size={28} className="text-secondary" /> : idx === 1 ? <GraduationCap size={28} className="text-primary" /> : <BookOpen size={28} className="text-secondary" />}
+                <div>
+                  <div className="w-10 h-10 bg-brand-light rounded-lg border border-brand-border flex items-center justify-center mb-5 text-primary">
+                    {idx === 0 ? <Users size={22} className="text-accent" /> : idx === 1 ? <GraduationCap size={22} className="text-primary" /> : <BookOpen size={22} className="text-accent" />}
                   </div>
-                  <h3 className="font-serif font-extrabold text-primary text-2xl mb-3">
+                  <h3 className="font-serif font-bold text-primary text-xl mb-2">
                     {srv.title}
                   </h3>
-                  <p className="text-brand-muted text-sm sm:text-base leading-relaxed mb-6">
+                  <p className="text-brand-muted text-sm leading-relaxed mb-6 font-sans">
                     {srv.desc}
                   </p>
                 </div>
-                <div className="p-8 pt-0 mt-auto">
+                <div className="mt-auto">
                   <Button
                     variant="primary"
                     size="md"
                     href={srv.link}
-                    className="w-full shadow-sm"
+                    className="w-full"
                   >
                     {srv.btnText}
                   </Button>
                 </div>
-              </motion.div>
+              </div>
             ))}
           </div>
         </div>
       </section>
 
       {/* Testimonials Section */}
-      <section className="py-20 bg-[#F7F5FC] border-y border-brand-border">
+      <section className="py-16 sm:py-20 bg-brand-light/40 border-y border-brand-border">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-3xl mx-auto mb-12">
-            <h2 className="font-serif text-3xl sm:text-4xl font-extrabold text-primary mb-4">
-              Real Stories. Real Impact.
+            <h2 className="font-serif text-3xl sm:text-4xl font-bold text-primary mb-3">
+              Parent Feedback &amp; Case Experiences
             </h2>
             <p className="text-brand-muted text-base sm:text-lg">
               Read how parents have experienced measurable developmental progress and inclusion in classrooms.
@@ -572,7 +541,7 @@ export default function Home() {
 
           <TestimonialCarousel />
 
-          <div className="text-center mt-12 flex flex-col sm:flex-row items-center justify-center gap-4">
+          <div className="text-center mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
             <Button
               variant="outline"
               size="md"
@@ -593,13 +562,12 @@ export default function Home() {
       </section>
 
       {/* Bottom CTA Banner */}
-      <section className="py-16 bg-gradient-to-r from-primary via-[#7A256B] to-secondary text-white text-center relative overflow-hidden">
-        <div className="absolute inset-0 bg-black/10"></div>
-        <div className="max-w-4xl mx-auto px-4 relative z-10 space-y-6">
-          <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-black">
-            Book Your Consultation Today – Just ₹99
+      <section className="py-14 sm:py-16 bg-primary text-white text-center relative overflow-hidden">
+        <div className="max-w-4xl mx-auto px-4 relative z-10 space-y-5">
+          <h2 className="font-serif text-3xl sm:text-4xl font-bold">
+            Book Your Consultation Today – ₹99
           </h2>
-          <p className="text-lg text-white/90 max-w-2xl mx-auto">
+          <p className="text-base sm:text-lg text-white/80 max-w-2xl mx-auto">
             Take the first step towards understanding your child's needs. Let's plan their inclusive pathway together.
           </p>
           <div className="pt-2">
@@ -607,55 +575,55 @@ export default function Home() {
               variant="white"
               size="lg"
               href="/book"
-              icon={<PhoneCall size={20} className="text-secondary" />}
-              className="px-8 sm:px-12 py-4 sm:py-5 !text-primary !bg-white hover:!bg-brand-light font-black text-base sm:text-lg rounded-2xl shadow-xl hover:shadow-2xl hover:scale-105 active:scale-95 transition-all"
+              icon={<PhoneCall size={18} className="text-primary" />}
+              className="px-8 py-3.5 font-bold"
             >
-              Book Now
+              Book Consultation Now
             </Button>
           </div>
         </div>
       </section>
 
       {/* Contact Section */}
-      <section className="py-20 bg-white" id="contact">
+      <section className="py-16 sm:py-20 bg-white" id="contact">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-stretch">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-stretch">
             
             {/* Contact Details Column */}
             <div className="lg:col-span-5 flex flex-col justify-between space-y-6">
               <div className="space-y-4">
-                <h2 className="font-serif text-3xl sm:text-4xl font-extrabold text-primary">
+                <h2 className="font-serif text-3xl sm:text-4xl font-bold text-primary">
                   Get In Touch
                 </h2>
                 <p className="text-brand-muted text-sm sm:text-base leading-relaxed">
                   Have questions about special education tutors, shadow teacher pricing, or registrations? Send a query and our team will get back to you within 24 hours.
                 </p>
-                <div className="space-y-2.5 pt-2 text-xs text-brand-muted">
+                <div className="space-y-2 pt-1 text-xs text-brand-muted">
                   <p className="flex items-center gap-2">
-                    <span className="text-secondary font-bold">✓</span> Direct Founder Mentorship &amp; Case Review
+                    <span className="text-accent font-bold">✓</span> Direct Founder Mentorship &amp; Case Review
                   </p>
                   <p className="flex items-center gap-2">
-                    <span className="text-secondary font-bold">✓</span> Quick 24-48hr Matching Turnaround
+                    <span className="text-accent font-bold">✓</span> Quick 24-48hr Matching Turnaround
                   </p>
                   <p className="flex items-center gap-2">
-                    <span className="text-secondary font-bold">✓</span> Active in Delhi NCR, Mumbai, Ahmedabad, Hyderabad, Bangalore &amp; Pune
+                    <span className="text-accent font-bold">✓</span> Active in Delhi NCR, Mumbai, Ahmedabad, Hyderabad, Bangalore &amp; Pune
                   </p>
                 </div>
               </div>
 
-              {/* Email Support Card - Wrapped entirely in mailto: link with consistent card style */}
+              {/* Email Support Card */}
               <a
                 href="mailto:theshadowbridgesupport@gmail.com"
-                className="block bg-white border border-brand-border rounded-2xl shadow-sm p-6 hover:shadow-md hover:border-primary/40 transition-all group cursor-pointer"
+                className="block bg-brand-light/30 border border-brand-border rounded-xl p-5 hover:border-primary/40 transition-colors group cursor-pointer"
                 title="Send email to The Shadow Bridge Support"
               >
                 <div className="flex items-center gap-4">
-                  <div className="p-3 bg-brand-light rounded-xl text-primary group-hover:bg-primary group-hover:text-white transition-colors flex-shrink-0 flex items-center justify-center w-12 h-12 border border-brand-border">
-                    <Send size={20} className="text-secondary group-hover:text-white transition-colors" />
+                  <div className="w-10 h-10 rounded-lg bg-white text-primary flex items-center justify-center border border-brand-border shrink-0">
+                    <Send size={18} className="text-primary" />
                   </div>
                   <div>
-                    <h3 className="font-bold text-brand-dark text-base group-hover:text-primary transition-colors">Email Support</h3>
-                    <p className="text-brand-muted text-sm font-semibold break-all">
+                    <h3 className="font-bold text-brand-dark text-sm group-hover:text-primary transition-colors">Email Support</h3>
+                    <p className="text-brand-muted text-xs font-medium break-all mt-0.5">
                       theshadowbridgesupport@gmail.com
                     </p>
                   </div>
@@ -663,31 +631,29 @@ export default function Home() {
               </a>
             </div>
 
-            {/* Quick Query Form Column - Consistent card styling */}
-            <div className="lg:col-span-7 bg-white border border-brand-border p-6 sm:p-8 rounded-2xl shadow-sm">
-              <h3 className="font-serif font-extrabold text-primary text-2xl mb-6">Send Us a Message</h3>
+            {/* Quick Query Form Column */}
+            <div className="lg:col-span-7 bg-white border border-brand-border p-6 sm:p-7 rounded-xl shadow-2xs">
+              <h3 className="font-serif font-bold text-primary text-xl mb-5">Send Us a Message</h3>
               
               {formSubmitted ? (
-                <motion.div
-                  initial={{ opacity: 0, scale: 0.95 }}
-                  animate={{ opacity: 1, scale: 1 }}
-                  className="bg-emerald-50 border border-emerald-200 text-emerald-800 p-6 rounded-2xl text-center space-y-3"
+                <div
+                  className="bg-emerald-50 border border-emerald-200 text-emerald-800 p-6 rounded-xl text-center space-y-3"
                 >
-                  <CheckCircle2 className="mx-auto text-emerald-600" size={40} />
-                  <h4 className="font-bold text-lg">Thank You!</h4>
-                  <p className="text-sm">Your message was sent successfully. Our support desk will call you back shortly.</p>
+                  <CheckCircle2 className="mx-auto text-emerald-600" size={36} />
+                  <h4 className="font-bold text-base">Thank You</h4>
+                  <p className="text-xs sm:text-sm">Your message was sent successfully. Our support desk will call you back shortly.</p>
                   <button
                     onClick={() => setFormSubmitted(false)}
-                    className="text-primary font-bold text-sm underline hover:text-secondary pt-2"
+                    className="text-primary font-semibold text-xs underline hover:text-accent pt-1"
                   >
                     Send another query
                   </button>
-                </motion.div>
+                </div>
               ) : (
-                <form onSubmit={handleFormSubmit} className="space-y-5">
-                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                    <div className="flex flex-col gap-1.5">
-                      <label htmlFor="name" className="text-xs font-bold text-brand-dark uppercase tracking-wider">Full Name</label>
+                <form onSubmit={handleFormSubmit} className="space-y-4">
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                    <div className="flex flex-col gap-1">
+                      <label htmlFor="name" className="text-xs font-semibold text-brand-dark">Full name</label>
                       <input
                         type="text"
                         id="name"
@@ -698,11 +664,11 @@ export default function Home() {
                         value={formData.name}
                         onChange={handleInputChange}
                         placeholder="e.g. Meera Sharma"
-                        className="p-3 border border-brand-border bg-white rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-primary/40 text-brand-dark"
+                        className="p-2.5 border border-brand-border bg-white rounded-lg text-xs sm:text-sm focus:outline-none focus:ring-1 focus:ring-primary text-brand-dark"
                       />
                     </div>
-                    <div className="flex flex-col gap-1.5">
-                      <label htmlFor="phone" className="text-xs font-bold text-brand-dark uppercase tracking-wider">Phone Number</label>
+                    <div className="flex flex-col gap-1">
+                      <label htmlFor="phone" className="text-xs font-semibold text-brand-dark">Phone number</label>
                       <input
                         type="tel"
                         id="phone"
@@ -713,14 +679,14 @@ export default function Home() {
                         value={formData.phone}
                         onChange={handleInputChange}
                         placeholder="e.g. 9876543210"
-                        className="p-3 border border-brand-border bg-white rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-primary/40 text-brand-dark"
+                        className="p-2.5 border border-brand-border bg-white rounded-lg text-xs sm:text-sm focus:outline-none focus:ring-1 focus:ring-primary text-brand-dark"
                       />
                     </div>
                   </div>
 
-                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                    <div className="flex flex-col gap-1.5">
-                      <label htmlFor="email" className="text-xs font-bold text-brand-dark uppercase tracking-wider">Email Address</label>
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                    <div className="flex flex-col gap-1">
+                      <label htmlFor="email" className="text-xs font-semibold text-brand-dark">Email address</label>
                       <input
                         type="email"
                         id="email"
@@ -731,18 +697,18 @@ export default function Home() {
                         value={formData.email}
                         onChange={handleInputChange}
                         placeholder="e.g. meera@gmail.com"
-                        className="p-3 border border-brand-border bg-white rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-primary/40 text-brand-dark"
+                        className="p-2.5 border border-brand-border bg-white rounded-lg text-xs sm:text-sm focus:outline-none focus:ring-1 focus:ring-primary text-brand-dark"
                       />
                     </div>
-                    <div className="flex flex-col gap-1.5">
-                      <label htmlFor="city" className="text-xs font-bold text-brand-dark uppercase tracking-wider">Preferred City</label>
+                    <div className="flex flex-col gap-1">
+                      <label htmlFor="city" className="text-xs font-semibold text-brand-dark">Preferred city</label>
                       <select
                         id="city"
                         name="city"
                         required
                         value={formData.city}
                         onChange={handleInputChange}
-                        className="p-3 border border-brand-border bg-white rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-primary/40 text-brand-dark"
+                        className="p-2.5 border border-brand-border bg-white rounded-lg text-xs sm:text-sm focus:outline-none focus:ring-1 focus:ring-primary text-brand-dark"
                       >
                         <option value="">Select City</option>
                         {CITIES.map((c) => (
@@ -752,17 +718,17 @@ export default function Home() {
                     </div>
                   </div>
 
-                  <div className="flex flex-col gap-1.5">
-                    <label htmlFor="message" className="text-xs font-bold text-brand-dark uppercase tracking-wider">Message</label>
+                  <div className="flex flex-col gap-1">
+                    <label htmlFor="message" className="text-xs font-semibold text-brand-dark">Message</label>
                     <textarea
                       id="message"
                       name="message"
                       required
-                      rows={4}
+                      rows={3}
                       value={formData.message}
                       onChange={handleInputChange}
-                      placeholder="Please describe how we can support your child..."
-                      className="p-3 border border-brand-border bg-white rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-primary/40 text-brand-dark"
+                      placeholder="Please describe your child's age, grade, and support requirements..."
+                      className="p-2.5 border border-brand-border bg-white rounded-lg text-xs sm:text-sm focus:outline-none focus:ring-1 focus:ring-primary text-brand-dark"
                     ></textarea>
                   </div>
 
@@ -771,8 +737,8 @@ export default function Home() {
                     variant="primary"
                     size="md"
                     disabled={loading}
-                    className="w-full py-3.5"
-                    icon={<Send size={16} />}
+                    className="w-full py-3"
+                    icon={<Send size={15} />}
                     iconPosition="right"
                   >
                     {loading ? 'Sending...' : 'Send Message'}

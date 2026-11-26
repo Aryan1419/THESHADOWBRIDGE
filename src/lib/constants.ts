@@ -257,38 +257,38 @@ export interface CityCardData {
 export const HOMEPAGE_CITIES: CityCardData[] = [
   {
     name: "Delhi NCR",
-    skyline: "🕌🏛️🏙️",
-    desc: "Trusted Support for Your Child's Growth in Delhi NCR.",
+    skyline: "Delhi • Gurgaon • Noida",
+    desc: "Classroom shadow teachers, academic home tutors, and in-person therapies.",
     color: "from-secondary/10 to-secondary/30"
   },
   {
     name: "Mumbai",
-    skyline: "🌊🏙️🏛️",
-    desc: "Trusted Support for Your Child's Growth in Mumbai.",
+    skyline: "Western Suburbs • South Mumbai • Thane",
+    desc: "Verified special education shadow teachers and 1-on-1 inclusive home tutors.",
     color: "from-secondary/10 to-secondary/30"
   },
   {
     name: "Ahmedabad",
-    skyline: "🏛️🕌🏢",
-    desc: "Trusted Support for Your Child's Growth in Ahmedabad.",
+    skyline: "SG Highway • Satellite • Vastrapur",
+    desc: "Trained educators supporting children across CBSE, ICSE, and IB school environments.",
     color: "from-accent/10 to-accent/30"
   },
   {
     name: "Hyderabad",
-    skyline: "🏰🏢🏬",
-    desc: "Experienced & Verified Shadow Teachers in Hyderabad.",
+    skyline: "Gachibowli • Hitec City • Jubilee Hills",
+    desc: "Individualized shadow teacher support and home tutoring for neurodivergent learners.",
     color: "from-secondary/10 to-secondary/30"
   },
   {
     name: "Bangalore",
-    skyline: "🌳🏢🏫",
-    desc: "Experienced & Verified Shadow Teachers and Tutors in Bangalore.",
+    skyline: "Whitefield • Indiranagar • Koramangala",
+    desc: "Experienced special educators for classroom integration and academic scaffolding.",
     color: "from-accent/10 to-accent/30"
   },
   {
     name: "Pune",
-    skyline: "🏰🏢🌳",
-    desc: "Trusted Support for Your Child's Growth in Pune.",
+    skyline: "Kothrud • Baner • Viman Nagar",
+    desc: "Compassionate shadow teachers and home tutors with weekly clinical progress reviews.",
     color: "from-secondary/10 to-secondary/30"
   }
 ];

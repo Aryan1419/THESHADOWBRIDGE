@@ -17,17 +17,17 @@ export interface ButtonProps extends React.ButtonHTMLAttributes<HTMLButtonElemen
 }
 
 const variantStyles: Record<ButtonVariant, string> = {
-  primary: 'btn-gradient text-white shadow-md hover:scale-[1.02] active:scale-[0.98] border-transparent',
-  secondary: 'bg-secondary text-white hover:bg-secondary/90 shadow-sm border-transparent hover:scale-[1.02] active:scale-[0.98]',
-  outline: 'bg-white border-2 border-primary text-primary hover:bg-brand-light shadow-xs hover:scale-[1.02] active:scale-[0.98]',
-  ghost: 'bg-brand-light/80 hover:bg-brand-light text-primary border border-brand-border/60 hover:border-brand-border',
-  white: 'bg-white text-primary hover:bg-brand-light shadow-xl hover:shadow-2xl border-transparent hover:scale-[1.02] active:scale-[0.98]',
+  primary: 'bg-primary text-white hover:bg-primary/90 shadow-2xs border border-transparent',
+  secondary: 'bg-secondary text-white hover:bg-secondary/90 shadow-2xs border border-transparent',
+  outline: 'bg-white border border-brand-border text-primary hover:bg-brand-light shadow-2xs',
+  ghost: 'bg-transparent hover:bg-brand-light text-primary border border-transparent hover:border-brand-border/60',
+  white: 'bg-white text-primary hover:bg-brand-light shadow-sm border border-brand-border',
 };
 
 const sizeStyles: Record<ButtonSize, string> = {
-  sm: 'px-3.5 py-1.5 text-xs rounded-full gap-1.5',
-  md: 'px-6 py-3 text-sm rounded-full gap-2',
-  lg: 'px-8 py-4 text-base rounded-full gap-2.5',
+  sm: 'px-3.5 py-1.5 text-xs rounded-lg gap-1.5',
+  md: 'px-5 py-2.5 text-sm rounded-xl gap-2',
+  lg: 'px-6 py-3.5 text-base rounded-xl gap-2.5',
 };
 
 export default function Button({
@@ -41,7 +41,7 @@ export default function Button({
   disabled,
   ...props
 }: ButtonProps) {
-  const baseClasses = `inline-flex items-center justify-center font-bold text-center transition-all duration-200 cursor-pointer disabled:opacity-50 disabled:pointer-events-none ${variantStyles[variant]} ${sizeStyles[size]} ${className}`;
+  const baseClasses = `inline-flex items-center justify-center font-semibold text-center transition-colors duration-150 cursor-pointer disabled:opacity-50 disabled:pointer-events-none ${variantStyles[variant]} ${sizeStyles[size]} ${className}`;
 
   const content = (
     <>

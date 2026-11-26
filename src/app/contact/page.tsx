@@ -2,7 +2,7 @@
 
 import React, { useState } from 'react';
 import Link from 'next/link';
-import { Mail, Clock, Send, CheckCircle2, Sparkles } from 'lucide-react';
+import { Mail, Clock, Send, CheckCircle2 } from 'lucide-react';
 import { motion } from 'framer-motion';
 
 import Navbar from '@/components/Navbar';
@@ -58,13 +58,12 @@ export default function Contact() {
       <Navbar />
 
       {/* Header Banner */}
-      <section className="pt-32 pb-16 bg-gradient-to-b from-[#F8F5FB] to-white border-b border-brand-border">
+      <section className="pt-32 pb-16 bg-[#F8F5FB] border-b border-brand-border">
         <div className="max-w-7xl mx-auto px-4 text-center">
-          <div className="inline-flex items-center gap-1.5 px-3 py-1 bg-accent/10 text-accent rounded-full text-xs font-bold uppercase tracking-wider mb-3">
-            <Sparkles size={12} />
+          <div className="inline-flex items-center gap-1.5 px-3 py-1 bg-primary/10 text-primary rounded-md text-xs font-semibold mb-3">
             <span>Operational Hub</span>
           </div>
-          <h1 className="font-serif text-4xl sm:text-5xl font-black text-primary mb-4">
+          <h1 className="font-serif text-4xl sm:text-5xl font-bold text-primary mb-4">
             Contact Our Team
           </h1>
           <p className="text-brand-muted text-base sm:text-lg max-w-2xl mx-auto">
@@ -81,8 +80,8 @@ export default function Contact() {
             {/* Info Column */}
             <div className="lg:col-span-5 space-y-8">
               <div>
-                <h2 className="font-serif text-3xl font-extrabold text-primary mb-4">
-                  Get Connected Instantly
+                <h2 className="font-serif text-3xl font-bold text-primary mb-4">
+                  Contact Our Special Education Team
                 </h2>
                 <p className="text-brand-muted text-sm sm:text-base leading-relaxed">
                   Have questions about our training modules, fees, or matching checklists? Submit a query and a representative will call you.
@@ -91,12 +90,12 @@ export default function Contact() {
 
               {/* Central Contacts */}
               <div className="space-y-6">
-                <div className="flex gap-4 p-4 border border-brand-border bg-brand-light/20 rounded-2xl">
+                <div className="flex gap-4 p-4 border border-brand-border bg-[#F8F5FB] rounded-xl">
                   <Mail className="text-primary flex-shrink-0 mt-1" size={20} />
                   <div>
-                    <h3 className="font-bold text-brand-dark">Email Support</h3>
-                    <p className="text-brand-muted text-sm font-semibold">
-                      <a href="mailto:theshadowbridgesupport@gmail.com" className="hover:text-accent transition-colors">
+                    <h3 className="font-semibold text-brand-dark">Email Support</h3>
+                    <p className="text-brand-muted text-sm font-medium">
+                      <a href="mailto:theshadowbridgesupport@gmail.com" className="hover:text-primary underline transition-colors">
                         theshadowbridgesupport@gmail.com
                       </a>
                     </p>
@@ -106,14 +105,14 @@ export default function Contact() {
             </div>
 
             {/* Form Column */}
-            <div className="lg:col-span-7 bg-brand-light/30 border border-brand-border p-8 sm:p-10 rounded-3xl shadow-sm">
-              <h3 className="font-serif font-extrabold text-primary text-2xl mb-6">Send Us a Message</h3>
+            <div className="lg:col-span-7 bg-[#F8F5FB] border border-brand-border p-8 sm:p-10 rounded-xl shadow-sm">
+              <h3 className="font-serif font-bold text-primary text-2xl mb-6">Send Us a Message</h3>
 
               {formSubmitted ? (
                 <motion.div
                   initial={{ opacity: 0, scale: 0.95 }}
                   animate={{ opacity: 1, scale: 1 }}
-                  className="bg-emerald-50 border border-emerald-200 text-emerald-800 p-6 rounded-2xl text-center space-y-3"
+                  className="bg-emerald-50 border border-emerald-200 text-emerald-800 p-6 rounded-xl text-center space-y-3"
                 >
                   <CheckCircle2 className="mx-auto text-emerald-600" size={40} />
                   <h4 className="font-bold text-lg">Thank You!</h4>
@@ -134,7 +133,7 @@ export default function Contact() {
                   )}
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div className="flex flex-col gap-1.5">
-                      <label htmlFor="name" className="text-xs font-bold text-brand-dark uppercase tracking-wider">Full Name</label>
+                      <label htmlFor="name" className="text-xs font-semibold text-brand-dark">Full name</label>
                       <input
                         type="text"
                         id="name"
@@ -147,7 +146,7 @@ export default function Contact() {
                       />
                     </div>
                     <div className="flex flex-col gap-1.5">
-                      <label htmlFor="phone" className="text-xs font-bold text-brand-dark uppercase tracking-wider">Phone Number</label>
+                      <label htmlFor="phone" className="text-xs font-semibold text-brand-dark">Phone number</label>
                       <input
                         type="tel"
                         id="phone"
@@ -163,7 +162,7 @@ export default function Contact() {
 
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div className="flex flex-col gap-1.5">
-                      <label htmlFor="email" className="text-xs font-bold text-brand-dark uppercase tracking-wider">Email Address</label>
+                      <label htmlFor="email" className="text-xs font-semibold text-brand-dark">Email address</label>
                       <input
                         type="email"
                         id="email"
@@ -176,7 +175,7 @@ export default function Contact() {
                       />
                     </div>
                     <div className="flex flex-col gap-1.5">
-                      <label htmlFor="city" className="text-xs font-bold text-brand-dark uppercase tracking-wider">Preferred City</label>
+                      <label htmlFor="city" className="text-xs font-semibold text-brand-dark">Preferred city</label>
                       <select
                         id="city"
                         name="city"
@@ -194,7 +193,7 @@ export default function Contact() {
                   </div>
 
                   <div className="flex flex-col gap-1.5">
-                    <label htmlFor="message" className="text-xs font-bold text-brand-dark uppercase tracking-wider">Detailed Message</label>
+                    <label htmlFor="message" className="text-xs font-semibold text-brand-dark">Detailed message</label>
                     <textarea
                       id="message"
                       name="message"
@@ -210,7 +209,7 @@ export default function Contact() {
                   <button
                     type="submit"
                     disabled={loading}
-                    className="btn-gradient w-full py-3.5 rounded-xl font-bold flex items-center justify-center gap-2 cursor-pointer disabled:opacity-50"
+                    className="w-full py-3.5 bg-primary hover:bg-primary/95 text-white rounded-xl font-bold flex items-center justify-center gap-2 cursor-pointer disabled:opacity-50 transition-all shadow-sm"
                   >
                     {loading ? 'Sending...' : 'Send Query'}
                     <Send size={16} />

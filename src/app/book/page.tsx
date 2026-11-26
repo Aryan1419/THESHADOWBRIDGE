@@ -4,7 +4,7 @@ import React, { useState, useEffect, Suspense } from 'react';
 import Link from 'next/link';
 import { useRouter, useSearchParams } from 'next/navigation';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Sparkles, Calendar, CreditCard, ShieldCheck, CheckCircle, ArrowRight, User, Phone, Mail, MapPin, Smile, MessageCircle, ShieldAlert, Info, Ticket } from 'lucide-react';
+import { Sparkles, Calendar, CreditCard, ShieldCheck, CheckCircle, CheckCircle2, ArrowRight, User, Phone, Mail, MapPin, Smile, MessageCircle, ShieldAlert, Info, Ticket } from 'lucide-react';
 import confetti from 'canvas-confetti';
 
 import Navbar from '@/components/Navbar';
@@ -409,7 +409,7 @@ function BookConsultationForm() {
                         </select>
                         {formData.requirement.includes('Home Therapy') && formData.city && formData.city !== 'Delhi NCR' && (
                           <p className="text-xs text-amber-800 bg-amber-50 p-2.5 rounded-xl border border-amber-200 font-medium mt-1">
-                            ⚠️ In-Home Therapy is exclusively available in <strong>Delhi NCR</strong>. For {formData.city}, please select <strong>🌐 Online Therapy Session (PAN India)</strong> or <strong>Online Parent Training</strong>.
+                            In-Home Therapy is exclusively available in <strong>Delhi NCR</strong>. For {formData.city}, please select <strong>Online Therapy Session (PAN India)</strong> or <strong>Online Parent Training</strong>.
                           </p>
                         )}
                       </div>
@@ -507,8 +507,8 @@ function BookConsultationForm() {
                           <option value="Classroom Shadow Teacher">Classroom Shadow Teacher</option>
                           <option value="Academic Home Tutor">Academic Home Tutor</option>
                           <option value="Home Therapy Sessions (Delhi NCR Only)">Home Therapy Sessions (Delhi NCR Only)</option>
-                          <option value="Online Therapy Session (PAN India)">🌐 Online Therapy Session (PAN India)</option>
-                          <option value="Online Parent Training (PAN India)">🌐 Online Parent Training (PAN India)</option>
+                          <option value="Online Therapy Session (PAN India)">Online Therapy Session (PAN India)</option>
+                          <option value="Online Parent Training (PAN India)">Online Parent Training (PAN India)</option>
                         </select>
                       </div>
                     </div>
@@ -518,10 +518,10 @@ function BookConsultationForm() {
                       <motion.div
                         initial={{ opacity: 0, y: -5 }}
                         animate={{ opacity: 1, y: 0 }}
-                        className="flex flex-col gap-1.5 p-4 bg-purple-50/60 border border-purple-200 rounded-2xl"
+                        className="flex flex-col gap-1.5 p-4 bg-brand-light/60 border border-brand-border rounded-xl"
                       >
-                        <label className="text-xs font-bold text-purple-950 uppercase tracking-wider flex items-center gap-1">
-                          <Sparkles size={14} className="text-secondary" /> Select Specific Therapy Type <span className="text-rose-500">*</span>
+                        <label className="text-xs font-semibold text-primary flex items-center gap-1">
+                          Select Specific Therapy Type <span className="text-rose-500">*</span>
                         </label>
                         <select
                           name="therapyType"
@@ -539,10 +539,10 @@ function BookConsultationForm() {
                               otherLocation: isOnline ? '' : prev.otherLocation
                             }));
                           }}
-                          className="p-3 border border-purple-200 bg-white rounded-xl text-sm font-bold text-purple-950 focus:outline-none focus:ring-2 focus:ring-secondary/40"
+                          className="p-3 border border-brand-border bg-white rounded-xl text-sm font-semibold text-primary focus:outline-none focus:ring-1 focus:ring-primary"
                         >
-                          <option value="ABA Online Therapy (PAN India)">🌐 ABA Online Therapy (PAN India)</option>
-                          <option value="Online Parent Training (PAN India)">🌐 Online Parent Training (PAN India)</option>
+                          <option value="ABA Online Therapy (PAN India)">ABA Online Therapy (PAN India)</option>
+                          <option value="Online Parent Training (PAN India)">Online Parent Training (PAN India)</option>
                           <option value="ABA Therapy">ABA Therapy (In-Home - Delhi NCR)</option>
                           <option value="Speech Therapy">Speech &amp; Language Therapy (In-Home)</option>
                           <option value="Occupational Therapy">Occupational Therapy (In-Home)</option>
@@ -552,18 +552,18 @@ function BookConsultationForm() {
                           <option value="Play Therapy">Play Therapy (In-Home)</option>
                           <option value="Counseling & Psychological Support">Counseling &amp; Psychological Support</option>
                         </select>
-                        <p className="text-xs text-purple-800 font-semibold mt-1">
+                        <p className="text-xs text-brand-dark/80 font-medium mt-1">
                           {formData.therapyType.includes('PAN India') || formData.therapyType.includes('Online') ? (
-                            <span>🌐 <strong>PAN India Online Service:</strong> Live 1-on-1 video sessions available to families anywhere across India.</span>
+                            <span><strong>PAN India Online Service:</strong> Live 1-on-1 video sessions available to families anywhere across India.</span>
                           ) : (
-                            <span>🔒 Note: In-Home Therapy Sessions are available exclusively in <strong>Delhi NCR</strong>.</span>
+                            <span><strong>In-Home Note:</strong> In-Home Therapy Sessions are available exclusively in <strong>Delhi NCR</strong>.</span>
                           )}
                         </p>
                       </motion.div>
                     )}
 
                     <div className="flex flex-col gap-1.5">
-                      <label className="text-xs font-bold text-brand-dark uppercase tracking-wider flex items-center gap-1">
+                      <label className="text-xs font-semibold text-brand-dark flex items-center gap-1">
                         <MessageCircle size={12} /> Additional Information / Child Challenges
                       </label>
                       <textarea
@@ -572,13 +572,13 @@ function BookConsultationForm() {
                         value={formData.message}
                         onChange={handleInputChange}
                         placeholder="Please describe your child's milestones or any learning setbacks..."
-                        className="p-3 border border-brand-border bg-white rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-primary/40 text-brand-dark"
+                        className="p-3 border border-brand-border bg-white rounded-xl text-sm focus:outline-none focus:ring-1 focus:ring-primary text-brand-dark"
                       />
                     </div>
 
                     {/* VIP Access / Therapy Coupon Code */}
                     <div className="flex flex-col gap-1.5 pt-2">
-                      <label className="text-xs font-bold text-primary uppercase tracking-wider flex items-center justify-between">
+                      <label className="text-xs font-semibold text-primary flex items-center justify-between">
                         <span className="flex items-center gap-1">
                           <Ticket size={14} className="text-accent" /> 
                           {isTherapyBooking ? 'Have a Therapy Coupon / Promo Code?' : 'Have a VIP Access Code / Referral Code?'}
@@ -591,21 +591,21 @@ function BookConsultationForm() {
                         value={formData.promoCode}
                         onChange={handleInputChange}
                         placeholder={isTherapyBooking ? "Enter Coupon Code" : "Enter VIP / Referral Code"}
-                        className="p-3 border border-brand-border bg-white rounded-xl text-sm font-mono font-bold text-primary focus:outline-none focus:ring-2 focus:ring-accent/40 uppercase"
+                        className="p-3 border border-brand-border bg-white rounded-xl text-sm font-mono font-semibold text-primary focus:outline-none focus:ring-1 focus:ring-primary uppercase"
                       />
                       <p className="text-xs text-brand-muted mt-1 font-medium">
                         Please enter your code in <strong>ALL CAPS</strong>.
                       </p>
                       {isTherapyCouponValid && (
-                        <div className="p-3 bg-emerald-50 border border-emerald-200 text-emerald-800 rounded-xl text-xs font-bold flex items-center gap-2 mt-1">
-                          <Sparkles size={16} className="text-emerald-600 shrink-0" />
-                          <span>✨ Coupon Applied! {formatCurrency(PRICING.CONSULTATION.PARENT_DEFAULT)} Therapy Fee Waived (100% OFF).</span>
+                        <div className="p-3 bg-emerald-50 border border-emerald-200 text-emerald-800 rounded-xl text-xs font-semibold flex items-center gap-2 mt-1">
+                          <CheckCircle2 size={16} className="text-emerald-600 shrink-0" />
+                          <span>Coupon Applied: {formatCurrency(PRICING.CONSULTATION.PARENT_DEFAULT)} Therapy Fee Waived (100% OFF).</span>
                         </div>
                       )}
                       {isShadowVipValid && (
-                        <div className="p-3 bg-emerald-50 border border-emerald-200 text-emerald-800 rounded-xl text-xs font-bold flex items-center gap-2 mt-1">
-                          <Sparkles size={16} className="text-emerald-600 shrink-0" />
-                          <span>✨ VIP Access Code Applied! {formatCurrency(PRICING.CONSULTATION.PARENT_DEFAULT)} Consultation Fee Waived (100% OFF).</span>
+                        <div className="p-3 bg-emerald-50 border border-emerald-200 text-emerald-800 rounded-xl text-xs font-semibold flex items-center gap-2 mt-1">
+                          <CheckCircle2 size={16} className="text-emerald-600 shrink-0" />
+                          <span>VIP Access Code Applied: {formatCurrency(PRICING.CONSULTATION.PARENT_DEFAULT)} Consultation Fee Waived (100% OFF).</span>
                         </div>
                       )}
                       {isTherapyUsingShadowCode && (

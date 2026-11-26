@@ -121,13 +121,12 @@ export default function Services() {
       />
 
       {/* Header Banner */}
-      <section className="pt-32 pb-16 bg-gradient-to-b from-[#F8F5FB] to-white border-b border-brand-border">
+      <section className="pt-32 pb-16 bg-brand-light/30 border-b border-brand-border">
         <div className="max-w-7xl mx-auto px-4 text-center">
-          <div className="inline-flex items-center gap-1.5 px-3 py-1 bg-accent/10 text-accent rounded-full text-xs font-bold uppercase tracking-wider mb-3">
-            <Sparkles size={12} />
-            <span>Empowered Education</span>
+          <div className="inline-flex items-center gap-1.5 px-3 py-1 bg-white text-primary border border-brand-border rounded-lg text-xs font-semibold mb-3">
+            <span>Specialized Educational Roles</span>
           </div>
-          <h1 className="font-serif text-4xl sm:text-5xl font-black text-primary mb-4">
+          <h1 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-primary mb-4">
             Our Supportive Services
           </h1>
           <p className="text-brand-muted text-base sm:text-lg max-w-2xl mx-auto">
@@ -137,35 +136,31 @@ export default function Services() {
       </section>
 
       {/* Detail Grid */}
-      <section className="py-20 bg-white">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-20">
+      <section className="py-16 sm:py-20 bg-white">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
           {serviceDetails.map((service, index) => {
             const isEven = index % 2 === 0;
             return (
-              <motion.div
+              <div
                 key={service.id}
                 id={service.id}
-                initial={{ opacity: 0, y: 40 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, margin: "-100px" }}
-                transition={{ duration: 0.6 }}
-                className={`flex flex-col lg:flex-row items-center gap-12 p-8 sm:p-12 rounded-3xl border border-brand-border bg-brand-light/20 ${
+                className={`flex flex-col lg:flex-row items-center gap-8 lg:gap-12 p-6 sm:p-10 rounded-2xl border border-brand-border bg-brand-light/20 ${
                   isEven ? '' : 'lg:flex-row-reverse'
                 }`}
               >
                 {/* Visual Block */}
-                <div className="w-full lg:w-1/2 bg-white border border-brand-border rounded-2xl p-8 sm:p-10 shadow-sm flex flex-col justify-between">
-                  <div className="p-4 bg-brand-light rounded-2xl w-fit mb-6">
+                <div className="w-full lg:w-1/2 bg-white border border-brand-border rounded-xl p-6 sm:p-8 shadow-2xs flex flex-col justify-between">
+                  <div className="w-10 h-10 bg-brand-light rounded-lg border border-brand-border flex items-center justify-center text-primary mb-5">
                     {service.icon}
                   </div>
-                  <h2 className="font-serif font-black text-primary text-2xl mb-1">{service.title}</h2>
-                  <p className="text-accent font-bold text-sm mb-4">{service.subtitle}</p>
-                  <p className="text-brand-muted text-sm sm:text-base leading-relaxed mb-6">
+                  <h2 className="font-serif font-bold text-primary text-xl mb-1">{service.title}</h2>
+                  <p className="text-accent font-semibold text-xs mb-3">{service.subtitle}</p>
+                  <p className="text-brand-muted text-sm leading-relaxed mb-6 font-sans">
                     {service.description}
                   </p>
                   <Link
                     href={service.ctaLink}
-                    className="btn-gradient w-fit px-6 py-3 rounded-full text-sm font-bold shadow hover:scale-105 active:scale-95 transition-all flex items-center gap-2"
+                    className="bg-primary hover:bg-primary/90 text-white w-fit px-5 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition-colors flex items-center gap-1.5 shadow-2xs"
                   >
                     <span>{service.ctaText}</span>
                     <ChevronRight size={14} />
@@ -173,42 +168,42 @@ export default function Services() {
                 </div>
 
                 {/* Features Block */}
-                <div className="w-full lg:w-1/2 space-y-6">
-                  <h3 className="font-serif font-bold text-primary text-xl">What this service includes:</h3>
-                  <ul className="space-y-4">
+                <div className="w-full lg:w-1/2 space-y-5">
+                  <h3 className="font-serif font-bold text-primary text-lg">What this service includes:</h3>
+                  <ul className="space-y-3.5">
                     {service.features.map((feature, fIdx) => (
-                      <li key={fIdx} className="flex items-start gap-3">
-                        <CheckCircle2 size={20} className="text-accent mt-0.5 flex-shrink-0" />
-                        <span className="text-brand-dark text-sm sm:text-base font-semibold leading-snug">
+                      <li key={fIdx} className="flex items-start gap-2.5">
+                        <CheckCircle2 size={18} className="text-accent mt-0.5 shrink-0" />
+                        <span className="text-brand-dark text-sm font-medium leading-snug">
                           {feature}
                         </span>
                       </li>
                     ))}
                   </ul>
-                  <div className="p-5 bg-white border border-brand-border rounded-xl mt-6">
-                    <p className="text-xs text-brand-muted">
+                  <div className="p-4 bg-white border border-brand-border rounded-lg mt-4">
+                    <p className="text-xs text-brand-muted leading-relaxed">
                       *Note: All matches are preceded by our Lead Mentor consultation assessment to formulate an optimal, customized goal plan.
                     </p>
                   </div>
                 </div>
 
-              </motion.div>
+              </div>
             );
           })}
         </div>
       </section>
 
       {/* Pricing / Plan consultation Hook */}
-      <section className="py-16 bg-gradient-to-r from-primary to-secondary text-white text-center">
-        <div className="max-w-4xl mx-auto px-4 space-y-5">
-          <h2 className="font-serif text-3xl font-black">Consultation & Matching Process</h2>
-          <p className="text-gray-200 text-sm sm:text-base max-w-2xl mx-auto leading-relaxed">
-            We operate with transparency. The initial assessment call is ₹99. Following the call, our subscription pricing depends on the hours of school shadowing or home tutoring requested. No placement fees, no surprises.
+      <section className="py-14 sm:py-16 bg-primary text-white text-center">
+        <div className="max-w-4xl mx-auto px-4 space-y-4">
+          <h2 className="font-serif text-3xl font-bold">Consultation &amp; Matching Process</h2>
+          <p className="text-white/80 text-sm sm:text-base max-w-2xl mx-auto leading-relaxed">
+            We operate with transparency. The initial assessment call is ₹99. Following the consultation, one-time placement fees are clearly structured (₹5,000 for shadow teachers, ₹3,000 for home tutors, ₹2,000 for therapies), with monthly educator compensation agreed upon directly.
           </p>
-          <div className="pt-3">
+          <div className="pt-2">
             <Link
               href="/book"
-              className="px-8 py-3.5 bg-white text-primary hover:bg-brand-light font-bold rounded-full inline-block shadow transition-all hover:scale-105"
+              className="px-6 py-3 bg-white text-primary hover:bg-brand-light font-bold text-sm rounded-xl inline-block transition-colors shadow-2xs"
             >
               Book ₹99 Consultation
             </Link>

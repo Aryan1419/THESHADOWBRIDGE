@@ -1,6 +1,6 @@
 import React from 'react';
 import Link from 'next/link';
-import { Sparkles, Quote } from 'lucide-react';
+import { Quote } from 'lucide-react';
 
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
@@ -72,12 +72,11 @@ export default async function Testimonials() {
       {/* Header Banner */}
       <section className="pt-32 pb-16 bg-brand-light border-b border-brand-border">
         <div className="max-w-7xl mx-auto px-4 text-center">
-          <div className="inline-flex items-center gap-1.5 px-3 py-1 bg-accent/10 text-accent rounded-full text-xs font-bold uppercase tracking-wider mb-3">
-            <Sparkles size={12} />
-            <span>Parent Stories</span>
+          <div className="inline-flex items-center gap-1.5 px-3 py-1 bg-primary/10 text-primary rounded-md text-xs font-semibold mb-3">
+            <span>Parent Experiences</span>
           </div>
           <h1 className="font-serif text-4xl sm:text-5xl font-bold tracking-tight text-primary mb-4">
-            Real Stories. Real Impact.
+            Parent Feedback &amp; Case Experiences
           </h1>
           <p className="text-brand-muted text-base sm:text-lg max-w-2xl mx-auto font-medium mb-6">
             Read verified feedback and testimonials from parents across Delhi NCR, Mumbai, Bangalore, Hyderabad, Ahmedabad, and Pune about their child&apos;s developmental breakthroughs with The Shadow Bridge.
@@ -86,7 +85,7 @@ export default async function Testimonials() {
           <div className="pt-2">
             <Link
               href="/leave-review"
-              className="btn-gradient px-6 py-3 rounded-full text-xs sm:text-sm font-bold inline-flex items-center gap-2 shadow-md hover:scale-105 active:scale-95 transition-all cursor-pointer"
+              className="px-6 py-3 bg-primary hover:bg-primary/95 text-white font-bold rounded-xl text-xs sm:text-sm inline-flex items-center gap-2 transition-all shadow-sm"
             >
               <Quote size={16} />
               <span>Leave a Review / Share Your Experience →</span>
@@ -112,7 +111,7 @@ export default async function Testimonials() {
           <div className="pt-2">
             <Link
               href="/book"
-              className="btn-gradient px-8 py-3.5 rounded-full font-bold shadow hover:scale-105 transition-all inline-block cursor-pointer"
+              className="px-8 py-3.5 bg-primary hover:bg-primary/95 text-white font-bold rounded-xl shadow-sm transition-all inline-block"
             >
               Book Consultation – ₹99
             </Link>

@@ -2,7 +2,7 @@
 
 import React, { useState } from 'react';
 import Link from 'next/link';
-import { HelpCircle, ChevronDown, Search, Filter, Sparkles } from 'lucide-react';
+import { HelpCircle, ChevronDown, Search, Filter } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 
 import Navbar from '@/components/Navbar';
@@ -95,14 +95,13 @@ export default function Faqs() {
       />
 
       {/* Header Banner */}
-      <section className="pt-32 pb-16 bg-gradient-to-b from-[#F8F5FB] to-white border-b border-brand-border">
+      <section className="pt-32 pb-16 bg-[#F8F5FB] border-b border-brand-border">
         <div className="max-w-7xl mx-auto px-4 text-center">
-          <div className="inline-flex items-center gap-1.5 px-3 py-1 bg-primary/10 text-primary rounded-full text-xs font-bold uppercase tracking-wider mb-3">
-            <Sparkles size={12} />
+          <div className="inline-flex items-center gap-1.5 px-3 py-1 bg-primary/10 text-primary rounded-md text-xs font-semibold mb-3">
             <span>Support Center</span>
           </div>
-          <h1 className="font-serif text-4xl sm:text-5xl font-black text-primary mb-4">
-            Help Directory & FAQs
+          <h1 className="font-serif text-4xl sm:text-5xl font-bold text-primary mb-4">
+            Help Directory &amp; FAQs
           </h1>
           <p className="text-brand-muted text-base sm:text-lg max-w-2xl mx-auto">
             Find immediate answers regarding special education shadows, home tutoring details, matching benchmarks, and billing estimates.
@@ -214,7 +213,7 @@ export default function Faqs() {
             Our support desk is operational 6 days a week to guide you. Send us a message and we will respond.
           </p>
           <div className="pt-2 flex justify-center gap-4">
-            <Link href="/contact" className="btn-gradient px-8 py-3 rounded-full font-bold shadow">
+            <Link href="/contact" className="px-8 py-3 bg-primary hover:bg-primary/95 text-white font-bold rounded-xl shadow-sm transition-all">
               Contact Desk
             </Link>
           </div>

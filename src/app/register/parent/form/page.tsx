@@ -441,11 +441,11 @@ function GatedRegistrationContent() {
                 <h3 className="font-serif text-lg font-bold text-primary border-b border-brand-border pb-2 flex items-center justify-between">
                   <span>{isOnlineTherapy ? 'Online Therapy & Coaching Details' : 'Home Therapy Specific Details'}</span>
                   {isOnlineTherapy ? (
-                    <span className="text-xs font-extrabold px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-900 border border-emerald-200 flex items-center gap-1">
-                      <span>🌐</span> <span>PAN-India / Online</span>
+                    <span className="text-xs font-semibold px-2.5 py-0.5 rounded-md bg-emerald-100 text-emerald-900 border border-emerald-200">
+                      PAN-India / Online
                     </span>
                   ) : (
-                    <span className="text-xs font-extrabold px-2.5 py-0.5 rounded-full bg-purple-100 text-purple-900 border border-purple-200">
+                    <span className="text-xs font-semibold px-2.5 py-0.5 rounded-md bg-purple-100 text-purple-900 border border-purple-200">
                       Delhi NCR Only
                     </span>
                   )}
@@ -453,16 +453,16 @@ function GatedRegistrationContent() {
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
-                    <label className="block text-xs font-bold text-brand-dark uppercase tracking-wider mb-1.5">
+                    <label className="block text-xs font-semibold text-brand-dark mb-1.5">
                       Selected Therapy Type
                     </label>
                     <select
                       value={therapyType}
                       onChange={(e) => setTherapyType(e.target.value)}
-                      className="w-full px-4 py-3 bg-purple-50/50 border border-purple-200 rounded-xl text-sm font-bold text-purple-950 focus:outline-none focus:ring-2 focus:ring-secondary/30"
+                      className="w-full px-4 py-3 bg-brand-light/50 border border-brand-border rounded-xl text-sm font-semibold text-primary focus:outline-none focus:ring-1 focus:ring-primary"
                     >
-                      <option value="Online Parent Training (PAN India)">🌐 Online Parent Training (PAN India)</option>
-                      <option value="ABA Online Therapy (PAN India)">🌐 ABA Online Therapy (PAN India)</option>
+                      <option value="Online Parent Training (PAN India)">Online Parent Training (PAN India)</option>
+                      <option value="ABA Online Therapy (PAN India)">ABA Online Therapy (PAN India)</option>
                       <option value="ABA Therapy">ABA Therapy (In-Home - Delhi NCR)</option>
                       <option value="Speech Therapy">Speech &amp; Language Therapy (In-Home)</option>
                       <option value="Occupational Therapy">Occupational Therapy (OT - In-Home)</option>

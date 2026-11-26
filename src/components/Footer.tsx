@@ -4,18 +4,18 @@ import { Mail } from 'lucide-react';
 
 export default function Footer() {
   return (
-    <footer className="bg-primary text-white pt-16 pb-8 border-t-4 border-accent">
+    <footer className="bg-primary text-white pt-16 pb-8 border-t border-white/10">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8 xl:gap-12 mb-12">
           
           {/* Column 1: Company Info */}
           <div className="md:col-span-2 lg:col-span-2">
             <Link href="/" className="flex items-center gap-3 group mb-5">
-              <span className="w-10 h-10 rounded-xl bg-white shadow-md flex items-center justify-center overflow-hidden border border-brand-border p-1 flex-shrink-0">
+              <span className="w-10 h-10 rounded-xl bg-white shadow-xs flex items-center justify-center overflow-hidden border border-brand-border p-1 flex-shrink-0">
                 <img src="/favicon-192.png" alt="The Shadow Bridge Logo" width={40} height={40} loading="lazy" className="w-full h-full object-contain" />
               </span>
               <div className="flex flex-col">
-                <span className="font-serif text-xl sm:text-2xl font-bold tracking-tight text-white leading-none animate-pulse">
+                <span className="font-serif text-xl sm:text-2xl font-bold tracking-tight text-white leading-none">
                   The Shadow Bridge
                 </span>
                 <span className="text-xs text-accent font-semibold tracking-normal mt-1">
@@ -31,7 +31,7 @@ export default function Footer() {
                 href="https://www.instagram.com/the_shadow_bridge?igsh=c2xhcjQ1bTU0djcw" 
                 target="_blank" 
                 rel="noopener noreferrer"
-                className="p-2.5 bg-white/10 hover:bg-accent rounded-full transition-all duration-200 flex items-center justify-center hover:scale-105 active:scale-95 text-white" 
+                className="p-2.5 bg-white/10 hover:bg-white/20 rounded-lg transition-colors flex items-center justify-center text-white" 
                 aria-label="Instagram"
                 title="Follow us on Instagram"
               >
@@ -45,7 +45,7 @@ export default function Footer() {
                 href="https://www.linkedin.com/in/pratibha-mishra-3992042ab/" 
                 target="_blank" 
                 rel="noopener noreferrer"
-                className="p-2.5 bg-white/10 hover:bg-accent rounded-full transition-all duration-200 flex items-center justify-center hover:scale-105 active:scale-95 text-white" 
+                className="p-2.5 bg-white/10 hover:bg-white/20 rounded-lg transition-colors flex items-center justify-center text-white" 
                 aria-label="LinkedIn"
                 title="Connect on LinkedIn"
               >
@@ -68,7 +68,6 @@ export default function Footer() {
               <li>
                 <Link href="/schools" className="hover:text-white transition-colors flex items-center gap-1.5">
                   <span>Collaboration — Schools</span>
-                  <span className="text-2xs text-accent font-bold bg-accent/15 px-1.5 py-0.5 rounded-full uppercase">NEW</span>
                 </Link>
               </li>
               <li><Link href="/check-status" className="hover:text-white transition-colors">Check Application Status</Link></li>

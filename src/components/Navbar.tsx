@@ -3,7 +3,7 @@
 import React, { useState, useEffect } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { Menu, X, PhoneCall, ChevronDown, Sparkles, CheckCircle2, ArrowRight } from 'lucide-react';
+import { Menu, X, PhoneCall, ChevronDown, CheckCircle2, ArrowRight } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 import ThemeToggle from './ThemeToggle';
 
@@ -105,11 +105,11 @@ export default function Navbar() {
             {/* 1. Logo & Brand Wordmark (Visible on Left on Desktop & Mobile) */}
             <div className="flex-shrink-0 min-w-0">
               <Link href="/" className="flex items-center gap-1.5 sm:gap-3 group">
-                <span className="w-8 h-8 sm:w-11 sm:h-11 rounded-lg sm:rounded-xl bg-white shadow-xs sm:shadow-sm group-hover:scale-105 transition-transform flex items-center justify-center overflow-hidden border border-brand-border p-0.5 sm:p-1 flex-shrink-0">
+                <span className="w-8 h-8 sm:w-11 sm:h-11 rounded-lg sm:rounded-xl bg-white shadow-xs sm:shadow-sm flex items-center justify-center overflow-hidden border border-brand-border p-0.5 sm:p-1 flex-shrink-0">
                   <img src="/favicon-192.png" alt="The Shadow Bridge Logo" width={44} height={44} className="w-full h-full object-contain" />
                 </span>
                 <div className="flex flex-col min-w-0">
-                  <span className="font-serif text-xs xs:text-base sm:text-2xl font-black text-primary tracking-tight leading-none truncate">
+                  <span className="font-serif text-xs xs:text-base sm:text-2xl font-bold text-primary tracking-tight leading-none truncate">
                     The Shadow Bridge
                   </span>
                   <span className="text-xs text-accent font-semibold tracking-normal mt-0.5 leading-none truncate">
@@ -239,12 +239,12 @@ export default function Navbar() {
               {/* Primary CTA Button - Compact on Mobile, Full on Desktop */}
               <Link
                 href="/book"
-                className="btn-gradient px-2.5 py-1.5 sm:px-5 sm:py-2.5 rounded-full text-xs sm:text-sm font-bold flex items-center gap-1 sm:gap-1.5 hover:scale-105 active:scale-95 transition-all shadow-xs sm:shadow-md whitespace-nowrap cursor-pointer shrink-0"
+                className="bg-primary hover:bg-primary/90 text-white px-3 py-1.5 sm:px-4 sm:py-2 rounded-xl text-xs sm:text-sm font-semibold flex items-center gap-1.5 transition-colors shadow-2xs whitespace-nowrap cursor-pointer shrink-0"
               >
-                <PhoneCall size={12} className="shrink-0 sm:w-3.5 sm:h-3.5" />
+                <PhoneCall size={13} className="shrink-0" />
                 <span className="sm:hidden">Book Call</span>
                 <span className="hidden sm:inline">Book Consultation</span>
-                <span className="hidden md:inline-block bg-white/20 px-2 py-0.5 rounded-full text-xs font-extrabold ml-1">₹99</span>
+                <span className="hidden md:inline-block bg-white/20 px-1.5 py-0.5 rounded-md text-xs font-medium ml-1 tabular-nums">₹99</span>
               </Link>
 
               {/* Mobile/Tablet Hamburger Menu Button - Hidden on lg+ screens */}
@@ -260,7 +260,7 @@ export default function Navbar() {
                 aria-expanded={isOpen}
               >
                 {isOpen ? <X size={18} className="sm:w-5 sm:h-5" /> : <Menu size={18} className="sm:w-5 sm:h-5" />}
-                <span className="hidden md:inline-block text-xs font-extrabold uppercase tracking-wider pr-1">
+                <span className="hidden md:inline-block text-xs font-semibold pr-1">
                   {isOpen ? 'Close' : 'Menu'}
                 </span>
               </button>
@@ -293,8 +293,8 @@ export default function Navbar() {
               onClick={(e) => e.stopPropagation()}
               className="fixed top-[56px] sm:top-[73px] left-0 w-full bg-white border-b border-brand-border shadow-2xl z-[60] overflow-hidden"
             >
-                {/* Brand Accent Top Stripe */}
-                <div className="h-1 bg-gradient-to-r from-primary via-secondary to-accent"></div>
+                {/* Subtle Brand Border */}
+                <div className="h-0.5 bg-primary/20"></div>
 
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 sm:py-6 max-h-[82vh] overflow-y-auto">
                   {/* Grid Layout for Desktop, Single Column for Mobile */}
@@ -302,8 +302,8 @@ export default function Navbar() {
                     
                     {/* Column 1: Main Pages & Check Status */}
                     <div className="space-y-1.5">
-                      <div className="text-xs font-bold text-primary uppercase tracking-widest px-3 mb-1.5 flex items-center gap-1.5">
-                        <Sparkles size={12} className="text-secondary" /> Main Navigation
+                      <div className="text-xs font-semibold text-primary px-3 mb-1.5">
+                        Main Navigation
                       </div>
                       
                       <Link
@@ -375,8 +375,8 @@ export default function Navbar() {
                       >
                         <span className="font-bold">Therapies – Home Sessions (Delhi NCR)</span>
                         <div className="flex items-center gap-2 shrink-0">
-                          <span className="px-2 py-0.5 bg-purple-100 text-purple-900 border border-purple-200 text-xs font-bold rounded-md uppercase tracking-wider">
-                            NEW
+                          <span className="px-1.5 py-0.5 bg-purple-100 text-purple-900 border border-purple-200 text-xs font-medium rounded">
+                            New
                           </span>
                           <ArrowRight size={14} className="text-brand-muted/70 opacity-60" />
                         </div>
@@ -394,8 +394,8 @@ export default function Navbar() {
                       >
                         <span className="font-bold">Collaboration — Schools</span>
                         <div className="flex items-center gap-2 shrink-0">
-                          <span className="px-2 py-0.5 bg-purple-100 text-purple-900 border border-purple-200 text-xs font-bold rounded-md uppercase tracking-wider">
-                            NEW
+                          <span className="px-1.5 py-0.5 bg-purple-100 text-purple-900 border border-purple-200 text-xs font-medium rounded">
+                            New
                           </span>
                           <ArrowRight size={14} className="text-brand-muted/70 opacity-60" />
                         </div>
@@ -413,7 +413,7 @@ export default function Navbar() {
                       >
                         <span className="font-bold">Resources &amp; Guides</span>
                         <div className="flex items-center gap-2 shrink-0">
-                          <span className="px-2 py-0.5 bg-purple-100 text-purple-900 border border-purple-200 text-xs font-bold rounded-md uppercase tracking-wider">
+                          <span className="px-1.5 py-0.5 bg-purple-100 text-purple-900 border border-purple-200 text-xs font-medium rounded">
                             Guides
                           </span>
                           <ArrowRight size={14} className="text-brand-muted/70 opacity-60" />
@@ -434,19 +434,14 @@ export default function Navbar() {
                           <CheckCircle2 size={16} className="text-secondary shrink-0" />
                           <span>Check Status</span>
                         </div>
-                        <div className="flex items-center gap-2">
-                          <span className="px-2 py-0.5 bg-secondary/15 text-secondary text-xs font-bold rounded-md uppercase tracking-wider border border-secondary/20">
-                            Lookup
-                          </span>
-                          <ArrowRight size={14} className="text-secondary opacity-70" />
-                        </div>
+                        <ArrowRight size={14} className="text-secondary opacity-70" />
                       </Link>
                     </div>
 
                     {/* Column 2: Program Sections (Parents & Shadow Teachers Dropdowns) */}
                     <div className="space-y-3 md:col-span-1">
-                      <div className="text-xs font-bold text-primary uppercase tracking-widest px-3 mb-1.5 flex items-center gap-1.5">
-                        <Sparkles size={12} className="text-secondary" /> Programs &amp; Registration
+                      <div className="text-xs font-semibold text-primary px-3 mb-1.5">
+                        Programs &amp; Registration
                       </div>
 
                       {/* Parents & Students Accordion / Dropdown */}
@@ -538,8 +533,8 @@ export default function Navbar() {
 
                     {/* Column 3: Support & Community + Consultation Action Card */}
                     <div className="space-y-3">
-                      <div className="text-xs font-bold text-primary uppercase tracking-widest px-3 mb-1.5 flex items-center gap-1.5">
-                        <Sparkles size={12} className="text-secondary" /> Support &amp; Community
+                      <div className="text-xs font-semibold text-primary px-3 mb-1.5">
+                        Support &amp; Community
                       </div>
 
                       <div className="space-y-1">
@@ -597,23 +592,23 @@ export default function Navbar() {
                       </div>
 
                       {/* Featured Consultation Action Card */}
-                      <div className="bg-gradient-to-br from-primary to-[#2A1D4E] text-white p-4 sm:p-5 rounded-2xl shadow-lg border border-primary/40 space-y-2.5">
+                      <div className="bg-primary text-white p-4 sm:p-5 rounded-xl border border-white/10 space-y-2.5">
                         <div className="flex items-center justify-between">
-                          <span className="text-xs font-bold text-accent uppercase tracking-widest">Assessment Call</span>
-                          <span className="px-2 py-0.5 bg-secondary text-white text-xs font-black rounded-full">₹99 Only</span>
+                          <span className="text-xs font-semibold text-accent">Assessment Call</span>
+                          <span className="px-2 py-0.5 bg-white/15 text-accent text-xs font-bold rounded tabular-nums">₹99</span>
                         </div>
                         <div>
                           <h4 className="font-serif text-sm sm:text-base font-bold text-white leading-tight">
                             Book 1-on-1 Consultation Call
                           </h4>
-                          <p className="text-xs text-brand-muted/90 mt-0.5 leading-relaxed">
-                            Speak directly with Founder Pratibha Mishra to assess your child's educational needs.
+                          <p className="text-xs text-white/80 mt-0.5 leading-relaxed">
+                            Speak directly with Founder Pratibha Mishra to assess your child&apos;s educational needs.
                           </p>
                         </div>
                         <Link
                           href="/book"
                           onClick={() => setIsOpen(false)}
-                          className="btn-gradient w-full py-2 sm:py-2.5 rounded-xl font-bold text-xs text-center flex items-center justify-center gap-1.5 shadow-md hover:scale-[1.02] active:scale-[0.98] transition-all cursor-pointer"
+                          className="w-full py-2 sm:py-2.5 rounded-xl font-bold text-xs text-center flex items-center justify-center gap-1.5 bg-accent text-primary hover:bg-accent/90 transition-all cursor-pointer"
                         >
                           <PhoneCall size={13} />
                           Schedule Session Now

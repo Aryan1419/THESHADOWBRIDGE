@@ -462,17 +462,16 @@ export default async function TherapyDetailPage({
             <span className="text-primary font-bold">{detail.name}</span>
           </nav>
 
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-purple-100 border border-purple-200 text-purple-950 text-xs font-extrabold uppercase">
-            <Sparkles size={12} className="text-secondary" />
-            <span>{isOnline ? '🌐 PAN INDIA (ONLINE SERVICE)' : '📍 Delhi NCR Home Session'}</span>
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-lg bg-brand-light border border-brand-border text-primary text-xs font-semibold">
+            <span>{isOnline ? 'PAN India (Online Service)' : 'Delhi NCR Home Visit'}</span>
           </div>
 
           <div className="flex items-start gap-4">
-            <div className="w-14 h-14 rounded-2xl bg-purple-100 text-purple-700 flex items-center justify-center font-bold shrink-0 shadow-sm border border-purple-200 mt-1">
-              <IconComp size={28} />
+            <div className="w-12 h-12 rounded-xl bg-brand-light text-primary flex items-center justify-center shrink-0 border border-brand-border mt-1">
+              <IconComp size={24} />
             </div>
             <div>
-              <h1 className="font-serif text-3xl sm:text-4xl font-black text-primary">
+              <h1 className="font-serif text-3xl sm:text-4xl font-bold text-primary">
                 {detail.name}
               </h1>
               <p className="text-xs sm:text-sm text-brand-muted mt-1 font-medium">
